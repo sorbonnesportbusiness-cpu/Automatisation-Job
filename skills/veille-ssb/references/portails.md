@@ -443,3 +443,11 @@ Aucune source JSON ou RSS proposée ce jour : `sources.json` inchangé.
 - Aucun nouveau portail ni source JSON/RSS proposée ce jour.
 - LinkedIn sans connexion : 429 dès les premières requêtes (agences, alternance, annonceurs, federations, finance, etranger) ; seule la famille linkedin a passé ~20 requêtes.
 - Stériles ou bloqués : Sport Stratégies (WebFetch refusé), Meent (pas de lien individuel), HelloWork par club (OL, PSG, Racing 92, Paris FC, Stade Français : rien), OM Taleez (liste vide), recrutement.lemans.org (JS), FFR Flatchr (aucune date), FDJ United, ffnatation/ffbb (403), fftt/ffgolf/ffessm (404), ffvolley/ffhockey (pas d'offre), Law Profiler, choisirleservicepublic (0 résultat via fetch), Ville de Paris (maintenance), Greenhouse hudl/kinexon/zwift/seatgeek/viagogo/peloton/oura, Ashby tonal/polar, Lever fantasy.
+
+## Ajouts du 2026-11-30
+
+- Aucun nouveau portail ni source JSON/RSS proposée ce jour (`out/sources-proposees/` vide) : rien ajouté à `sources.json`.
+- LinkedIn sans connexion : 429 dès les premières requêtes (agregateurs, alternance, annonceurs, cdi-idf, etranger, finance, linkedin).
+- Stériles ou bloqués : Sport Stratégies (WebFetch refusé), Meent, La Bonne Alternance (JS), HelloWork alternance (écoles anonymes), Club Brugge (403), Everton (page vide), UK Sport (coaching/bénévolat), Eintracht Frankfurt (allemand), Atlético (rien de junior), join.com Paris La Défense Arena (API non obtenue), GL events (aucun junior IDF), OM Taleez (vide), FFR Flatchr, Decathlon DigitalRecruiters, careers.ol.fr, ffvoile (erreur), ffgolf (404), ffhockeysurglace (DNS), choisirleservicepublic (0 résultat), Village de la Justice (page 1 seule lue), Ville de Paris travaillerpourparis (maintenance), indeed et jobteaser (403).
+- Slugs ATS testés sans résultat : formula1, mclaren, fcbarcelona, realmadrid, bayernmunich, worldrugby, fiba, atp, wta, tottenhamhotspur, chelseafc, liverpoolfc, acmilan, inter, ajax, benfica, laliga, uci ; Greenhouse draftkings, tonal, onefootball, sportradar, dazn, fanatics, sportsbet, trainingpeaks, strava, komoot, playtomic, sofascore ; une quarantaine de slugs startups/esport/fitness/outdoor.
+- Valides mais sans offre junior sport business ce jour (non ajoutés) : Greenhouse hudl, fanduel, peloton ; matchi.teamtailor.com ; rapha.teamtailor.com.

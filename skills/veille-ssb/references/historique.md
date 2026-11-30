@@ -3,6 +3,36 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-11-30 (27 offres)
+
+- 2026-11-30 | Stage | A.S.O. (Amaury Sport Organisation) | STAGE - Attaché Commercial H/F | https://carrieres.aso.fr/jobs/8811349-stage-attache-commercial-h-f
+- 2026-11-29 | CDD | École nationale des sports de montagne (ENSM) | Chargé(e) de mission juridique droit public / droit du sport (CDD 24 mois) | https://www.lawprofiler.com/offres-emploi-juridique-ecole-nationale-des-sports-de-montagne-chargee-de-mission-juridique-droit-public-droit-du-sport-cdd-24-mois-date-limite-pour-candidater-26-dec-2026-16543.html
+- 2026-11-27 | CDI | Amiens SC Football | Juriste junior F/H | https://www.linkedin.com/jobs/view/4494606048/
+- 2026-11-27 | Stage | Alpes 2030 (COJOP Jeux d'hiver) | Stagiaire - Assistant(e) chef(fe) de projet Marque, Expériences et Contenus (MEC) | https://carrieres.alpes2030.org/jobs/8809838-stagiaire-assistant-e-chef-fe-de-projet-marque-experiences-et-contenus-mec
+- 2026-11-27 | Stage | Nike | Inc. UK & Ireland Sales Internship | https://nike.wd1.myworkdayjobs.com/nke/job/London-United-Kingdom/Nike--Inc-UK---Ireland-Sales-Internship_R-98070-1
+- 2026-11-27 | Stage | Nike | Inc. UK & Ireland Marketing Internship | https://nike.wd1.myworkdayjobs.com/nke/job/London-United-Kingdom/Nike--Inc-UK---Ireland-Marketing-Internship_R-98072
+- 2026-11-27 | Stage | PUMA | Internship Global Go-to-Market Sport 360 | https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Internship-Global-Go-to-Market-Sport-360_R44654
+- 2026-11-27 | Stage | PUMA | Internship Energy, Culture & Collaborations | https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Internship-Energy--Culture---Collaborations_R44656
+- 2026-11-27 | Stage | PUMA | Internship Sports Marketing Motorsport | https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Internship-Sports-Marketing-Motorsport_R44657
+- 2026-11-27 | Stage | A.S.O. - Amaury Sport Organisation | STAGE - Assistant Commercial Cyclisme 02/27 | https://www.linkedin.com/jobs/view/4495068443
+- 2026-11-27 | Stage | Région Normandie | Stagiaire gratifié « Chargé de projets Sport » (Campus Normandie Sport) | https://www.linkedin.com/jobs/view/4495053177
+- 2026-11-26 | Stage | A.S.O. (Amaury Sport Organisation) | STAGE - Assistant Commercial Cyclisme 02/27 | https://carrieres.aso.fr/jobs/8802253-stage-assistant-commercial-cyclisme-02-27
+- 2026-11-26 | Stage | Paris Saint-Germain | Stagiaire Business Intelligence & Developpement Commercial - Janvier 2027 | https://parissaintgermain.wd3.myworkdayjobs.com/rejoigneznous/job/BOULOGNE-BILLANCOURT/STAGIAIRE-BUSINESS-INTELLIGENCE---DEVELOPPEMENT-COMMERCIAL--H-F----JANVIER-2027_015259
+- 2026-11-26 | Stage | Paris Saint-Germain | Stagiaire Journaliste Reporter D'image - MARS 2027 | https://parissaintgermain.wd3.myworkdayjobs.com/rejoigneznous/job/BOULOGNE-BILLANCOURT/STAGIAIRE-JOURNALISTE-REPORTER-D-IMAGE--H-F----MARS-2027_015262
+- 2026-11-26 | Stage | PUMA | Internship Sports Marketing Operations | https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Central-Europe/Internship-Sports-Marketing-Operations_R44636-1
+- 2026-11-26 | Stage | PUMA | Internship Marketing Content Production | https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Internship-Marketing-Content-Production_R44637
+- 2026-11-26 | CDI | Paris Saint-Germain | Account Manager Hospitalités Football (F/H) | https://parissaintgermain.wd3.myworkdayjobs.com/rejoigneznous/job/BOULOGNE-BILLANCOURT/ACCOUNT-MANAGER-HOSPITALITES-FOOTBALL-F-H_015257
+- 2026-11-26 | CDI | Nike | Specialist II, Brand Marketing, Football, France | https://nike.wd1.myworkdayjobs.com/nke/job/Paris-France/Specialist-II--Brand-Marketing--Football--France_R-97355
+- 2026-11-26 | Stage | Ville de Lyon (Direction des Sports) | Stagiaire gratifié F/H - Actions égalité des genres dans le sport | https://www.emploi-territorial.fr/offre/o069261126001387-stagiaire-gratifie-actions-egalite-genres-dans-le-sport
+- 2026-11-24 | Stage | UTMB® Group | Assistant Communication Social Media H/F (stage) | https://www.linkedin.com/jobs/view/4494180996
+- 2026-11-24 | Stage | UTMB® Group | Assistant Production de Contenus H/F (stage) | https://www.linkedin.com/jobs/view/4494185692
+- 2026-11-17 | Stage | Paris Saint-Germain | STAGIAIRE ACCOUNT MANAGER (H/F) - FEVRIER 2027 (billetterie B2B, Stadium Revenues) | https://www.linkedin.com/jobs/view/4490418546
+- 2026-11-16 | Stage | Havas Play | Stage - Analyst Sport & Entertainment Sponsorship (F/H/X), janvier ou mars 2027, 6 mois | https://fr.linkedin.com/jobs/view/analyst-sport-entertainment-sponsorship-f-h-x-at-havas-play-%F0%9F%87%AB%F0%9F%87%B7-4480247702
+- 2026-11-16 | Stage | Spartner Travel | Stagiaire Sales & Guest Experience Assistant (H/F) - équipe Motorsport | https://www.linkedin.com/jobs/view/4490640164
+- 2026-11-09 | Stage | LFP Media (Ligue de Football Professionnel) | Assistant Service Marketing aux Clubs H/F (stage de 6 mois) | https://www.hellowork.com/fr-fr/emplois/85322982.html
+- 2026-10-30 | Stage | Fédération Française de Football (FFF) | Assistant journaliste reporter d’image H.F | https://taleez.com/apply/stagiaire-jri-journaliste-reporter-d-images-paris-federation-francaise-de-football
+- 2026-10-12 | Stage | Alpes 2030 (COJOP Jeux d'hiver) | Stage | Appui aux Opérations Territoriales - Pôle Hautes-Alpes (F/H) | https://carrieres.alpes2030.org/jobs/8529884-stage-appui-aux-operations-territoriales-pole-hautes-alpes-f-h
+
 ## Veille du 2026-11-26 (27 offres)
 
 - 2026-11-26 | Stage | Salomon (Amer Sports) | Stage - Wintersports Content Marketing | https://fr.linkedin.com/jobs/view/stage-wintersports-content-marketing-at-salomon-4495259922
