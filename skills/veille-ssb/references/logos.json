@@ -630,6 +630,21 @@
    "fichier": "region-normandie.jpg",
    "source": "Wikimedia Commons, File:Logo-region-normandie-rvb.jpg, 2026-11-30",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Logo-region-normandie-rvb.jpg/960px-Logo-region-normandie-rvb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "hbs host broadcast services": {
+   "fichier": "hbs-host-broadcast-services.svg",
+   "source": "Wikimedia Commons, File:HBS Logo SVG.svg, 2026-12-04",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/HBS_Logo_SVG.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "ffa federation francaise d athletisme": {
+   "fichier": "ffa-federation-francaise-d-athletisme.jpg",
+   "source": "Wikimedia Commons, File:Logo-FFA.jpg, 2026-12-04",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Logo-FFA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "atp tour": {
+   "fichier": "atp-tour.svg",
+   "source": "Wikimedia Commons, File:ATP Tour logo.svg, 2026-12-04",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/ATP_Tour_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   }
  },
  "alias": {
@@ -663,7 +678,8 @@
   "federation francaise de cyclisme": "federation francaise de cyclisme ffc",
   "groupe amaury l equipe": "l equipe groupe amaury",
   "plenitude arena ex paris la defense arena": "plenitude arena paris la defense arena racing 92",
-  "lfp media ligue de football professionnel": "ligue de football professionnel lfp"
+  "lfp media ligue de football professionnel": "ligue de football professionnel lfp",
+  "salomon": "salomon amer sports"
  },
  "introuvables": {
   "goxoa sports beer": "2026-11-10",
@@ -769,6 +785,15 @@
   "klox": "2026-11-26",
   "ville de lyon direction des sports": "2026-11-30",
   "utmb group": "2026-11-30",
-  "spartner travel": "2026-11-30"
+  "spartner travel": "2026-11-30",
+  "outdoor consulting": "2026-12-04",
+  "lcl": "2026-12-04",
+  "paris entertainment company": "2026-12-04",
+  "feeling sports": "2026-12-04",
+  "bold house": "2026-12-04",
+  "leveled ex com over": "2026-12-04",
+  "l equipe": "2026-12-04",
+  "tennis club lillois": "2026-12-04",
+  "plenitude arena racing 92": "2026-12-04"
  }
 }

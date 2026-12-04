@@ -451,3 +451,10 @@ Aucune source JSON ou RSS proposée ce jour : `sources.json` inchangé.
 - Stériles ou bloqués : Sport Stratégies (WebFetch refusé), Meent, La Bonne Alternance (JS), HelloWork alternance (écoles anonymes), Club Brugge (403), Everton (page vide), UK Sport (coaching/bénévolat), Eintracht Frankfurt (allemand), Atlético (rien de junior), join.com Paris La Défense Arena (API non obtenue), GL events (aucun junior IDF), OM Taleez (vide), FFR Flatchr, Decathlon DigitalRecruiters, careers.ol.fr, ffvoile (erreur), ffgolf (404), ffhockeysurglace (DNS), choisirleservicepublic (0 résultat), Village de la Justice (page 1 seule lue), Ville de Paris travaillerpourparis (maintenance), indeed et jobteaser (403).
 - Slugs ATS testés sans résultat : formula1, mclaren, fcbarcelona, realmadrid, bayernmunich, worldrugby, fiba, atp, wta, tottenhamhotspur, chelseafc, liverpoolfc, acmilan, inter, ajax, benfica, laliga, uci ; Greenhouse draftkings, tonal, onefootball, sportradar, dazn, fanatics, sportsbet, trainingpeaks, strava, komoot, playtomic, sofascore ; une quarantaine de slugs startups/esport/fitness/outdoor.
 - Valides mais sans offre junior sport business ce jour (non ajoutés) : Greenhouse hudl, fanduel, peloton ; matchi.teamtailor.com ; rapha.teamtailor.com.
+
+## Ajouts du 2026-12-04
+- LinkedIn sans connexion : 429 dès la première requête ou après 4 fiches (familles alternance, annonceurs, cdi-idf, finance, etranger). Ne pas insister, passer par les sites employeurs.
+- Stériles ce jour : Meent et lesportrecrute.fr (pas de lien individuel), jobteaser (anciennes offres), Racine /fr/carrieres (404), ffgolf, ffjudo, fftt, ffe, cnosf.franceolympique.com/emploi (404), ffbb.com (403), fftri.com (certificat invalide), ffvoile (erreur), choisirleservicepublic, emploi-territorial, travaillerpourparis.
+- Village de la Justice cat=20 (offsets 0 à 1940) : 1 seule annonce sport, déjà au tableau.
+- GL events get_hr_data : 1 Mo de JSON, à lire avec curl et un filtre plutôt qu'avec WebFetch.
+- Startups : une cinquantaine de slugs testés, sans offre utile (Greenhouse oura, zwift, peloton ; Ashby tonal, ladder, polar ; Teamtailor ottobock, rapha, coros, spond).

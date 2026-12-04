@@ -3,6 +3,50 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-12-04 (41 offres)
+
+- 2026-12-04 | Stage | Outdoor Consulting | Assistant(e) chef(fe) de projet événementiel (stage) - MB Race | https://fr.linkedin.com/jobs/view/4497195600
+- 2026-12-03 | Stage | Salomon | STAGE - Shopper marketing Junior H/F - AMERSPORTS | https://jobs.smartrecruiters.com/Salomon/744000165049690
+- 2026-12-03 | Stage | Salomon | INTERNSHIP - Retail Marketing & Brand Experience Coordinator M/F/X | https://jobs.smartrecruiters.com/Salomon/744000164998169
+- 2026-12-03 | Stage | LFP Media | LFP Media - Offre de stage | https://carrieres.lfp.fr/jobs/8839586-lfp-media-offre-de-stage
+- 2026-12-03 | Stage | Paris Saint-Germain | Stagiaire Controleur DE Gestion - MARS 2027 | https://parissaintgermain.wd3.myworkdayjobs.com/rejoigneznous/job/BOULOGNE-BILLANCOURT/STAGIAIRE-CONTROLEUR-DE-GESTION-F-H---MARS-2027_015351
+- 2026-12-03 | Stage | Fédération Française de Rugby | Stage 6 mois - Assistant chargé de contenus digitaux rugby (H/F) | https://careers.flatchr.io/fr/company/ffr/vacancy/4jl2lpedvml9wbxk-stage-6-mois-assistant-charge-de-contenus-digitaux-rugby-h-f/
+- 2026-12-03 | Stage | Olympique Lyonnais Groupe | Stage - Chef de projet évènementiel | https://www.linkedin.com/jobs/view/4495469825
+- 2026-12-03 | CDI | Olympique Lyonnais Groupe | Coordinateur événementiel et régie (H/F) | https://www.linkedin.com/jobs/view/4495473693
+- 2026-12-03 | Stage | LCL | STAGE - Sponsoring & Évènementiel Sportif (H/F) | https://www.linkedin.com/jobs/view/4497672426
+- 2026-12-03 | CDD | HBS (Host Broadcast Services) | External Communications Coordinator - Global Sports Events | https://www.linkedin.com/jobs/view/4498152159
+- 2026-12-02 | Stage | Paris Saint-Germain | Stagiaire Assistant(e) Webmarketing - Janvier 2027 | https://parissaintgermain.wd3.myworkdayjobs.com/rejoigneznous/job/BOULOGNE-BILLANCOURT/STAGIAIRE-ASSISTANT-E--WEBMARKETING-F-H---JANVIER-2027_015341
+- 2026-12-02 | Stage | FFA (Fédération Française d'Athlétisme) | Offre de stage - Assistant(e) Journaliste Rédacteur(trice) F/H | https://federationfrancaisedathletisme.recruitee.com/o/offre-de-stage-assistante-journaliste-redacteurtrice-fh-3
+- 2026-12-02 | CDI | Olympique Lyonnais / Eagle Football Group (OL, OL Lyonnes) | Coordinateur événementiel et régie (H/F) (DECINES, 69, FR, 69150) | https://careers.ol.fr/job/DECINES-Coordinateur-%C3%A9v%C3%A9nementiel-et-r%C3%A9gie-%28HF%29-69-69150/1379086457/
+- 2026-12-02 | CDD | Olympique Lyonnais / Eagle Football Group (OL, OL Lyonnes) | Coordinateur événementiel et régie (H/F) - CDD 6 mois (DECINES, 69, FR, 69150) | https://careers.ol.fr/job/DECINES-Coordinateur-%C3%A9v%C3%A9nementiel-et-r%C3%A9gie-%28HF%29-CDD-6-mois-69-69150/1379092757/
+- 2026-12-02 | Stage | Outdoor Consulting | ASSISTANT(E) CHEF(FE) DE PROJET EVENEMENTIEL | https://www.sportstrategies.com/offre-emploi/assistante-cheffe-de-projet-evenementiel-2/
+- 2026-12-02 | Stage | Paris Entertainment Company | Assistant(e) des Partenariats - stage | https://www.linkedin.com/jobs/view/4496675087
+- 2026-12-02 | Stage | Feeling Sports | Stage - Business developer B2B (H/F) | https://www.linkedin.com/jobs/view/4496760136
+- 2026-12-02 | Stage | Bold House | Stagiaire - Monteur·euse vidéo esport (H/F) | https://www.linkedin.com/jobs/view/4497054299
+- 2026-12-01 | Stage | A.S.O. - Amaury Sport Organisation | STAGE - Attaché Commercial - Droits TV H/F | https://fr.linkedin.com/jobs/view/4495995113
+- 2026-12-01 | Stage | ATP Tour | Intern, ATP Challenger | https://atptourinc.careers.hibob.com/jobs/c02a4264-bff2-4fbc-b15e-6b1d5231af6f
+- 2026-12-01 | Stage | Decathlon | Rejoins-nous en stage pour l'organisation du Vitalsport à Vannes ! | https://joinus.decathlon.fr/fr/annonce/4717123-rejoins-nous-en-stage-pour-lorganisation-du-vitalsport-a-vannes-56000-vannes
+- 2026-12-01 | Stage | Decathlon | Rejoins-nous en stage pour la communication du Vitalsport ! | https://joinus.decathlon.fr/fr/annonce/4716643-rejoins-nous-en-stage-pour-la-communication-du-vitalsport-10150-lavau
+- 2026-12-01 | Stage | Decathlon | DECATHLON SALAISE : Rejoins-nous en stage pour l'organisation du Vitalsport ! | https://joinus.decathlon.fr/fr/annonce/4715743-decathlon-salaise-rejoins-nous-en-stage-pour-lorganisation-du-vitalsport-38150-salaise-sur-sanne
+- 2026-12-01 | Stage | Fédération Française de Rugby | Stage 6 mois - Assistant juriste (H/F) | https://careers.flatchr.io/fr/company/ffr/vacancy/gjqbwprb6y5pardl-stage-assistant-juriste-h-f/
+- 2026-12-01 | Stage | Olympique Lyonnais / Eagle Football Group (OL, OL Lyonnes) | Stage - Chef de projet évènementiel (H/F) (DECINES, 69, FR, 69150) | https://careers.ol.fr/job/DECINES-Stage-Chef-de-projet-%C3%A9v%C3%A8nementiel-%28HF%29-69-69150/1378965457/
+- 2026-12-01 | Stage | Feeling Sports | Stage Business Developer (H/F) | https://www.sportstrategies.com/offre-emploi/stage-business-developer-h-f/
+- 2026-12-01 | Stage | Leveled (ex Com'Over) | STAGE Assistant(e) Communication, Marketing et Influence | https://www.sportstrategies.com/offre-emploi/stage-assistante-communication-marketing-et-influence/
+- 2026-12-01 | Stage | Paris Entertainment Company (Accor Arena, adidas arena) | Assistant(e) des Partenariats H/F - stage | https://emplois.parisentertainmentcompany.com/jobs/8820724-assistant-e-des-partenariats-h-f-stage
+- 2026-12-01 | Stage | ATP Tour | Intern, ATP Challenger (6 mois) | https://www.linkedin.com/jobs/view/4497217751
+- 2026-11-30 | Stage | Salomon | INTERNSHIP -Category Merchandising Assistant Sportstyle Footwear | https://jobs.smartrecruiters.com/Salomon/744000164304991
+- 2026-11-30 | Stage | ATP Tour | Intern, Digital Marketing | https://atptourinc.careers.hibob.com/jobs/3ac84831-879d-4103-8222-0142c1bd8864
+- 2026-11-30 | Stage | Decathlon | OFFRE DE STAGE - MARKETING ACTIVATION | https://joinus.decathlon.fr/fr/annonce/4714023-offre-de-stage-marketing-activation-74400-chamonix-mont-blanc
+- 2026-11-30 | Stage | ATP Tour | Intern, Digital Marketing (social media) | https://www.linkedin.com/jobs/view/4496504904
+- 2026-11-27 | Stage | L'Équipe | Stage - Chargé(e) de Projet Digital et Marketing - Ballondor.com | https://www.linkedin.com/jobs/view/4494605548
+- 2026-11-27 | Stage | Betclic Group | Stage - Chef de projet marketing (H/F) | https://www.linkedin.com/jobs/view/4495526145
+- 2026-11-27 | Stage | UTMB Group | Assistant Marketing Digital (stage) | https://www.linkedin.com/jobs/view/4494401121
+- 2026-11-27 | Stage | UTMB Group | Assistant Chargé de projet évènementiel (stage) | https://www.linkedin.com/jobs/view/4494196571
+- 2026-11-27 | Stage | UTMB Group | Assistant Chef de projet LiveTrail (stage) | https://www.linkedin.com/jobs/view/4494185691
+- 2026-11-26 | Stage | Fédération Française de Football (FFF) | Assistant Déploiement des Pratiques H.F | https://taleez.com/apply/assistant-deploiement-des-pratiques-h-f-paris-federation-francaise-de-football
+- 2026-11-25 | Stage | Tennis Club Lillois | Assistant(e) Manager Général (Play In Challenger Lille) | https://www.sportstrategies.com/offre-emploi/assistante-manager-general/
+- 2026-10-22 | CDI | Plenitude Arena / Racing 92 | Gestionnaire billetterie Racing 92 | https://join.com/companies/parisladefense-arena/16961325-gestionnaire-billetterie-racing-92
+
 ## Veille du 2026-11-30 (27 offres)
 
 - 2026-11-30 | Stage | A.S.O. (Amaury Sport Organisation) | STAGE - Attaché Commercial H/F | https://carrieres.aso.fr/jobs/8811349-stage-attache-commercial-h-f
