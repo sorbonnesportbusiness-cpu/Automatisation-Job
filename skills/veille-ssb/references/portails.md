@@ -458,3 +458,10 @@ Aucune source JSON ou RSS proposée ce jour : `sources.json` inchangé.
 - Village de la Justice cat=20 (offsets 0 à 1940) : 1 seule annonce sport, déjà au tableau.
 - GL events get_hr_data : 1 Mo de JSON, à lire avec curl et un filtre plutôt qu'avec WebFetch.
 - Startups : une cinquantaine de slugs testés, sans offre utile (Greenhouse oura, zwift, peloton ; Ashby tonal, ladder, polar ; Teamtailor ottobock, rapha, coros, spond).
+
+## Ajouts du 2026-12-07
+- Aucune source JSON/RSS proposée ce jour (`out/sources-proposees/` vide) : `sources.json` inchangé.
+- LinkedIn sans connexion : 429 dès la première requête ou après 2 à 4 requêtes (agences, alternance, annonceurs, droit, etranger, finance, linkedin).
+- Stériles ou bloqués : Sport Stratégies (déjà couvert), La Bonne Alternance (JS), HelloWork par club en alternance (0), HelloWork stage finance sport (0), join.com Paris La Défense Arena (rien de pertinent), OM Taleez (vide), urbansoccer.softy.pro (302), Village de la Justice cat=20 (2 offres sport, déjà livrées), racine.eu/fr/carrieres (404), ffnatation (403), Club Brugge (403), Everton (vide), fcbarcelona/realmadrid/acmilan careers (DNS), uefa.com careers (404), UK Sport (aucun stage), adidas Herzogenaurach (rien de junior en Europe), WADA BambooHR (Montréal), choisirleservicepublic, travaillerpourparis.
+- Nouveaux slugs valides mais sans junior : Greenhouse eversports (Paris/Vienne, 10 postes), hudl ; Greenhouse fanduel, prizepicks, underdog, seatgeek (US). À explorer : lagardere.teamtailor.com (751 Ko, non exploré).
+- Slugs sans résultat : Lever swish, hudl, teamworks, kinexon, blast, kickoff ; Greenhouse teamliquid, fnatic, ticketswap, sportsengine, vividseats, stats, liquipedia, blitz, twocircles, octagon ; Teamtailor spond, matchi ; Personio outdooractive ; Recruitee puregym.

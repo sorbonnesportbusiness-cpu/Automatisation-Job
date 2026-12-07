@@ -3,6 +3,16 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-12-07 (7 offres)
+
+- 2026-12-05 | CDD | Saint-Quentin-en-Yvelines (SQY) | Chargé(e) de mission événementiel sportif (F/H) | https://www.emploi-territorial.fr/offre/o078261204001125-charge-e-mission-evenementiel-sportif-h
+- 2026-12-04 | Stage | LCL (Groupe Crédit Agricole) | STAGE - Sponsoring & Évènementiel Sportif H/F (Réf. 2026-117946) | https://groupecreditagricole.jobs/fr/nos-offres-emploi/579-170478-3-stage---sponsoring-et-venementiel-sportif-hf-reference--2026-117946--/
+- 2026-12-04 | Stage | Salomon | INTERNSHIP - Junior Nordic Marketing Coordinator M/F/X | https://jobs.smartrecruiters.com/Salomon/744000165293420
+- 2026-12-04 | CDI | Alpes 2030 (COJOP Jeux d'hiver) | Directeur(trice) Artistique Junior (F/H) | CDI | https://carrieres.alpes2030.org/jobs/8843322-directeur-trice-artistique-junior-f-h-cdi
+- 2026-12-04 | Stage | LFP - Ligue de Football Professionnel (LFP Media) | LFP Media - Stagiaire Assistant(e) Influence et Activations Digitales (H/F) | https://fr.linkedin.com/jobs/view/lfp-media-offre-de-stage-at-lfp-ligue-de-football-professionnel-4497386385
+- 2026-11-24 | CDI | Ligue de Football Professionnel | Chargé de Projets Partenariats Junior H/F | https://www.hellowork.com/fr-fr/emplois/85819405.html
+- 2026-11-17 | Stage | Stade de France (GL events) | Stage - Assistant(e) RSE Stade de France (début janvier 2027) | https://inrecruitingfr.intervieweb.it/glevents/jobs/assistante-rse-stagiaire-stade-de-france-147126/fr/
+
 ## Veille du 2026-12-04 (41 offres)
 
 - 2026-12-04 | Stage | Outdoor Consulting | Assistant(e) chef(fe) de projet événementiel (stage) - MB Race | https://fr.linkedin.com/jobs/view/4497195600
