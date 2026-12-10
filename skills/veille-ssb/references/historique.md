@@ -3,6 +3,40 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-12-10 (31 offres)
+
+- 2026-12-10 | Stage | SPORTFIVE | Stage - Contrôleur / Contrôleuse de Gestion | https://jobs.sportfive.com/job/Boulogne-Billancourt-Stage-Contr%C3%B4leur-Contr%C3%B4leuse-de-Gestion-FH-92100/1380160355/
+- 2026-12-10 | Stage | Decathlon | STAGE EVENEMENTIEL - Chargé-e de projet VITALSPORT | https://joinus.decathlon.fr/fr/annonce/4731397-stage-evenementiel-charge-e-de-projet-vitalsport-33700-merignac
+- 2026-12-10 | Stage | Automobile Club de l'Ouest (24 Heures du Mans) | Stage - Assistant(e) opérationnel(le) événements et signalétique (F/H) | https://recrutement.lemans.org/offer/11284-NDQ0NTMtME43Tm9y
+- 2026-12-10 | Stage | 54 Group | Intern (Sports & Entertainment placement year / internship, 54 | SportGate International | ION 54) | https://www.linkedin.com/jobs/view/4498752465
+- 2026-12-10 | Stage | Club to Play | Stage marketing & community management | https://www.linkedin.com/jobs/view/4500699341
+- 2026-12-10 | CDI | Hudl | Sales Development Representative (Elite) | https://job-boards.greenhouse.io/hudl/jobs/8467381
+- 2026-12-09 | Stage | A.S.O. - Amaury Sport Organisation | STAGE - Assistant chef de projet organisation – Fan Parks & Salons H/F | https://fr.linkedin.com/jobs/view/4499631012
+- 2026-12-09 | Stage | SCS Football Club | Chargé(e) de Communication & Partenariats en stage | https://fr.linkedin.com/jobs/view/4500291846
+- 2026-12-09 | Stage | Salomon | INTERNSHIP - Marketing Analyst M/F/X | https://jobs.smartrecruiters.com/Salomon/744000166250944
+- 2026-12-09 | Stage | A.S.O. (Amaury Sport Organisation) | STAGE - Assistant chef de projet organisation – Fan Parks & Salons H/F | https://carrieres.aso.fr/jobs/8861655-stage-assistant-chef-de-projet-organisation-fan-parks-salons-h-f
+- 2026-12-09 | Stage | Automobile Club de l'Ouest (Circuit des 24 Heures) | Stage - Assistant(e) Karting (F/H) | https://recrutement.lemans.org/offer/11284-NDQ0NTMtZFRxN1Vo
+- 2026-12-09 | CDI | 160over90 | Account Executive, Partnerships (sponsoring et activation) | https://www.linkedin.com/jobs/view/4491436674
+- 2026-12-08 | Stage | A.S.O. - Amaury Sport Organisation | STAGE - Assistant Relations Presse 03-27 | https://fr.linkedin.com/jobs/view/4498641730
+- 2026-12-08 | Stage | A.S.O. (Amaury Sport Organisation) | STAGE - Assistant Chef de Produit Marketing - Sponsoring 03-27 | https://www.linkedin.com/jobs/view/4498654166
+- 2026-12-08 | Stage | A.S.O. (Amaury Sport Organisation) | STAGE - Assistant Chargé d'Etudes Marketing H/F | https://carrieres.aso.fr/jobs/8855886-stage-assistant-charge-d-etudes-marketing-h-f
+- 2026-12-08 | Stage | Groupe Amaury (L'Équipe) | Stage – Rédacteur / Journaliste web (H/F) | https://carrieres.amaury.com/jobs/8853707-stage-redacteur-journaliste-web-h-f
+- 2026-12-08 | Stage | Groupe Amaury (L'Équipe) | Stage – Vidéaste / Monteur vidéo (H/F) | https://carrieres.amaury.com/jobs/8853633-stage-videaste-monteur-video-h-f
+- 2026-12-08 | Stage | Fédération Française de Football (FFF) | Assistant Gestion des Compétitions et Licence Club LFFP H.F | https://taleez.com/apply/assistant-gestion-des-competitions-et-licence-club-lffp-h-f-paris-federation-francaise-de-football
+- 2026-12-08 | Stage | PUMA | Intern Lifestyle Marketing Strategic Key Accounts Europe | https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Utrecht---PEG--Regional-Hub/Intern-Lifestyle-Marketing-Strategic-Key-Accounts-Europe_R44753
+- 2026-12-08 | Stage | Fédération Française de Rugby | Stage 6 mois - Assistant chargé de communication - Programme d'engagement (H/F) | https://careers.flatchr.io/fr/company/ffr/vacancy/g8owlpgyvkxn63o1-stage-6-mois-assistant-charge-de-communication-programme-dengagement-h-f/
+- 2026-12-08 | CDI | Havas Play UK | Account Executive (Activation Team, partenariats, sponsoring et contenu football) | https://www.linkedin.com/jobs/view/4499884769
+- 2026-12-08 | CDD | Soccer Aid Productions | Brand and Marketing Executive (Soccer Aid for UNICEF) | https://www.linkedin.com/jobs/view/4499838386
+- 2026-12-08 | Stage | On | Intern - Global Events Management | https://www.linkedin.com/jobs/view/4499856528
+- 2026-12-07 | Stage | A.S.O. (Amaury Sport Organisation) | STAGE - Assistant Relations Presse 03-27 | https://carrieres.aso.fr/jobs/8850765-stage-assistant-relations-presse-03-27
+- 2026-12-07 | Stage | A.S.O. (Amaury Sport Organisation) | STAGE - Assistant Projet Marketing H/F | https://carrieres.aso.fr/jobs/8850303-stage-assistant-projet-marketing-h-f
+- 2026-12-07 | Stage | Bordeaux Events And More | Stagiaire Coordination sportive - Jumping International de Bordeaux (H/F) | https://fr.linkedin.com/jobs/view/stagiaire-coordination-sportive-jumping-international-de-bordeaux-h-f-at-bordeaux-events-and-more-4498477644
+- 2026-12-04 | Stage | Salomon | STAGE - Wintersports Content Marketing M/F/X | https://jobs.smartrecruiters.com/Salomon/744000165289746
+- 2026-12-04 | Stage | O'Neill Europe | Brand and Sports Marketing Internship (mars 2027) | https://www.linkedin.com/jobs/view/4496140122
+- 2026-12-03 | Stage | Paris Saint-Germain | Stagiaire Administration DES Ventes - Janvier 2027 | https://parissaintgermain.wd3.myworkdayjobs.com/rejoigneznous/job/BOULOGNE-BILLANCOURT/STAGIAIRE-ADMINISTRATION-DES-VENTES--H-F----JANVIER-2027_015350
+- 2026-12-03 | CDD | London Spirit (The Hundred) | London Spirit Marketing Executive | https://www.linkedin.com/jobs/view/4497310635
+- 2026-11-30 | Stage | A.S.O. (Amaury Sport Organisation) | STAGE - Attaché Commercial - Droits TV H/F | https://carrieres.aso.fr/jobs/8811349-stage-attache-commercial-droits-tv-h-f
+
 ## Veille du 2026-12-07 (7 offres)
 
 - 2026-12-05 | CDD | Saint-Quentin-en-Yvelines (SQY) | Chargé(e) de mission événementiel sportif (F/H) | https://www.emploi-territorial.fr/offre/o078261204001125-charge-e-mission-evenementiel-sportif-h

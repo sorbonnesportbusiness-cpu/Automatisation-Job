@@ -660,6 +660,11 @@
    "fichier": "stade-de-france-gl-events.svg",
    "source": "Wikimedia Commons, File:Logo Stade de France - 2013.svg, 2026-12-07",
    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Logo_Stade_de_France_-_2013.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "london spirit the hundred": {
+   "fichier": "london-spirit-the-hundred.jpg",
+   "source": "Wikimedia Commons, File:The One Hundred – Logo Hamburg 2016 01.JPG, 2026-12-10",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/The_One_Hundred_%E2%80%93_Logo_Hamburg_2016_01.JPG/960px-The_One_Hundred_%E2%80%93_Logo_Hamburg_2016_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   }
  },
  "alias": {
@@ -695,16 +700,17 @@
   "plenitude arena ex paris la defense arena": "plenitude arena paris la defense arena racing 92",
   "lfp media ligue de football professionnel": "ligue de football professionnel lfp",
   "salomon": "salomon amer sports",
-  "ligue de football professionnel": "ligue de football professionnel lfp"
+  "ligue de football professionnel": "ligue de football professionnel lfp",
+  "automobile club de l ouest circuit des 24 heures": "automobile club de l ouest aco"
  },
  "introuvables": {
   "goxoa sports beer": "2026-11-10",
   "act for sport": "2026-11-10",
-  "lfp media": "2026-11-10",
+  "lfp media": "2026-12-10",
   "bluegreen ugolf": "2026-11-10",
   "intersport france": "2026-11-10",
   "cdos mayenne comite departemental olympique et sportif": "2026-11-10",
-  "oreca events": "2026-11-10",
+  "oreca events": "2026-12-10",
   "golazo events france golazo group": "2026-11-10",
   "events arena distributeur b2b de packages hospitalites sport et culture": "2026-11-10",
   "hurricane group groupe abeo": "2026-11-10",
@@ -721,7 +727,7 @@
   "excel sports management": "2026-11-10",
   "mairie de metz pole des sports": "2026-11-10",
   "federation nationale profession sport loisirs cdos 95": "2026-11-10",
-  "betclic group": "2026-11-10",
+  "betclic group": "2026-12-10",
   "racing 92 paris la defense arena": "2026-11-10",
   "kantar media": "2026-11-10",
   "l ultra marin organisation": "2026-11-10",
@@ -734,7 +740,7 @@
   "trainsweateat": "2026-11-10",
   "stellantis motorsport": "2026-11-10",
   "r ocean developpement": "2026-11-10",
-  "prematch": "2026-11-10",
+  "prematch": "2026-12-10",
   "puma group": "2026-11-10",
   "headline events": "2026-11-10",
   "smartworkout equipement de fitness groupe luni": "2026-11-10",
@@ -810,6 +816,15 @@
   "leveled ex com over": "2026-12-04",
   "l equipe": "2026-12-04",
   "tennis club lillois": "2026-12-04",
-  "plenitude arena racing 92": "2026-12-04"
+  "plenitude arena racing 92": "2026-12-04",
+  "54 group": "2026-12-10",
+  "club to play": "2026-12-10",
+  "hudl": "2026-12-10",
+  "scs football club": "2026-12-10",
+  "160over90": "2026-12-10",
+  "soccer aid productions": "2026-12-10",
+  "on": "2026-12-10",
+  "bordeaux events and more": "2026-12-10",
+  "o neill europe": "2026-12-10"
  }
 }
