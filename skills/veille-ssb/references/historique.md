@@ -3,6 +3,21 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-12-14 (12 offres)
+
+- 2026-12-14 | Stage | Fédération Française de Rugby (FFR) | Stage 6 mois - Juriste droit du sport / Assistant juriste (Master 2 droit du sport / élève-avocat) - janvier 2027 | https://careers.flatchr.io/fr/company/ffr/vacancy/k5amxpq34ejngz2o-stage-6-mois-assistant-juriste-h-f/
+- 2026-12-13 | Stage | Paris Saint-Germain | Assistant Fan Engagement H/F | https://www.hellowork.com/fr-fr/emplois/85442211.html
+- 2026-12-12 | Alternance | Eurosport (Warner Bros. Discovery) | Alternance / Stage - Sports Ad Sales Marketing | https://fr.linkedin.com/jobs/view/alternance-stage-sports-ad-sales-marketing-at-eurosport-4501392733
+- 2026-12-12 | Stage | Decathlon | Rejoins nous en stage la team décathlon Bois-Senart pour son Vitalsport 2027! | https://joinus.decathlon.fr/fr/annonce/4734225-rejoins-nous-en-stage-la-team-decathlon-bois-senart-pour-son-vitalsport-2027-77176-savigny-le-temple
+- 2026-12-12 | Stage | Fédération Française de Tennis (FFT) | Stage - Activations & Servicing Partenariats Fédéraux H/F | https://www.hellowork.com/fr-fr/emplois/85357045.html
+- 2026-12-11 | CDD | Protection judiciaire de la jeunesse (DT Aquitaine Nord) | Chargé de Mission Événementiel - Challenge Michelet 2028 - Sport Santé H/F | https://www.hellowork.com/fr-fr/emplois/86427015.html
+- 2026-12-11 | Stage | Groupe Amaury (L'Équipe) | Stage 6 mois - Chargé(e) de Projet Digital & Marketing - Ballondor.com | https://carrieres.amaury.com/jobs/8873283-stage-6-mois-charge-e-de-projet-digital-marketing-ballondor-com
+- 2026-12-11 | Stage | Groupe Amaury (L'Équipe) | Stage 6 mois - Chargé(e) de Projet Diversification-Interactivité Antenne | https://carrieres.amaury.com/jobs/8872340-stage-6-mois-charge-e-de-projet-diversification-interactivite-antenne
+- 2026-12-09 | Stage | A.S.O. - Amaury Sport Organisation | STAGE - Assistant Chargé d'Etudes Marketing H/F | https://fr.linkedin.com/jobs/view/stage-assistant-charg%C3%A9-d-etudes-marketing-h-f-at-a-s-o-amaury-sport-organisation-4499055330
+- 2026-12-03 | Stage | LFP Media | Stage - Assistant(e) Influence et Activations Digitales (H/F) | https://carrieres.lfp.fr/jobs/8839586-stage-assistant-e-influence-et-activations-digitales-h-f
+- 2026-11-26 | Stage | Région Normandie | Stagiaire Gratifié Chargé de Projets Sport H/F | https://www.hellowork.com/fr-fr/emplois/85908935.html
+- 2026-11-25 | Stage | Automobile Club de l'Ouest (24 Heures du Mans) | Stage assistant(e) pôle signalétique (F/H) – janvier 2027, 6 mois | https://recrutement.lemans.org/offer/11284-NDQ0NTMtM1NsNlZY
+
 ## Veille du 2026-12-10 (31 offres)
 
 - 2026-12-10 | Stage | SPORTFIVE | Stage - Contrôleur / Contrôleuse de Gestion | https://jobs.sportfive.com/job/Boulogne-Billancourt-Stage-Contr%C3%B4leur-Contr%C3%B4leuse-de-Gestion-FH-92100/1380160355/
