@@ -3,6 +3,33 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-12-17 (24 offres)
+
+- 2026-12-16 | Stage | L'Équipe (Amaury Media) | Stage - Chargé de Marketing Cross-Media (H/F) | https://fr.linkedin.com/jobs/view/4502630791
+- 2026-12-16 | Stage | Racing Club de Lens | Chargé(e) de projets fonds de dotation et RSE | https://fr.linkedin.com/posts/racingclubdelens_chargee-de-projets-fonds-de-dotation-et-activity-7538958234720845825-wxki
+- 2026-12-16 | Alternance | Nielsen Sports France (Nielsen Media) | Apprenticeship - Account Manager (sports) - 12 months | https://fr.linkedin.com/jobs/view/apprenticeship-account-manager-sports-12-months-duration-to-be-based-in-bezons-at-nielsen-4500741560
+- 2026-12-15 | Stage | Groupe Amaury (L'Équipe) | Stage - Chargé de Marketing Cross-Media (H/F) | https://carrieres.amaury.com/jobs/8886825-stage-charge-de-marketing-cross-media-h-f
+- 2026-12-15 | Stage | Decathlon | STAGE EVENEMENTIEL - Chargé-e de projet VITALSPORT DECATHLON ANCENIS/ST GEREON | https://joinus.decathlon.fr/fr/annonce/4737567-stage-evenementiel-charge-e-de-projet-vitalsport-decathlon-ancenisst-gereon-44150-saint-gereon
+- 2026-12-15 | Stage | Decathlon | Rejoins-nous en stage pour l'organisation du Vitalsport - STAGE 6 MOIS ! | https://joinus.decathlon.fr/fr/annonce/4737423-rejoins-nous-en-stage-pour-lorganisation-du-vitalsport-stage-6-mois-14120-mondeville
+- 2026-12-15 | Stage | Decathlon | Assistant Patnership Owner - Kipsta | https://joinus.decathlon.fr/fr/annonce/4737035-assistant-patnership-owner-kipsta-59150-wattrelos
+- 2026-12-15 | CDI | Fédération Française de Rugby | Chargé de projet merchandising H/F | https://careers.flatchr.io/fr/company/ffr/vacancy/k0m5o9y8qelnxbqb-charge-de-projet-merchandising-h-f/
+- 2026-12-15 | Stage | Fédération Française Handisport | Stagiaire Master 2 / Élève-avocat(e), chargé(e) de mission juridique (M2 Droit du sport privilégié) | https://www.lawprofiler.com/offres-emploi-juridique-federation-francaise-handisport-stagiaire-master-2-eleve-avocate-chargee-de-mission-juridique-m2-droit-du-sport-privilegie-16854.html
+- 2026-12-15 | Stage | Fédération Française de Football (FFF) - LFFP | Assistant Gestion des Compétitions & Licence Club LFFP | https://www.hellowork.com/fr-fr/emplois/86507625.html
+- 2026-12-14 | Stage | PUMA | Stage - Assistant(e) Trade Marketing & Activation | https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Strasbourg/STAGE---ASSISTANT-E--TRADE-MARKETING---ACTIVATION-H-F_R44843-1
+- 2026-12-14 | Stage | Decathlon | Rejoins-nous en stage pour l'organisation des Sacrés Jeux Rémois ! | https://joinus.decathlon.fr/fr/annonce/4736237-rejoins-nous-en-stage-pour-lorganisation-des-sacres-jeux-remois-51350-cormontreuil
+- 2026-12-14 | Stage | FFR - Fédération Française de Rugby | Stage juriste droit du sport - Janvier 2027 (Master 2 droit du sport / élève-avocat) | https://www.lawprofiler.com/offres-emploi-juridique-ffr-federation-francaise-de-rugby-stage-juriste-droit-du-sport-janv-27-master-2-droit-du-sport-eleve-avocate-16835.html
+- 2026-12-13 | Stage | Fédération Française de Football (FFF) | Assistant Études Marketing | https://www.hellowork.com/fr-fr/emplois/85442209.html
+- 2026-12-12 | Stage | Fédération Française de Tennis (Roland-Garros) | Stage - Coordination Logistique BtoB | https://www.hellowork.com/fr-fr/emplois/85357047.html
+- 2026-12-12 | CDD | Fédération Française de Tennis (FFT) | Chargé de Communication Fédérale | https://www.hellowork.com/fr-fr/emplois/85357053.html
+- 2026-12-11 | Stage | Toulouse Football Club | Stagiaire Assistant(e) Contrôleur(se) de Gestion | https://fr.linkedin.com/posts/toulousefc_offre-de-stage-assistante-contr%C3%B4leur-activity-7537182921179291650-1F8p
+- 2026-12-10 | Stage | AS Monaco | Stagiaire Chargé de Marque Junior | https://www.linkedin.com/jobs/view/4498474638/
+- 2026-12-10 | Stage | Cabinet ASK | Stagiaire en droit du sport | https://fr.linkedin.com/posts/cabinet-ask_offre-de-stage-activity-7536763231126847488-11V0
+- 2026-12-10 | CDD | Comue de Toulouse (Université de Toulouse) | Chargé(e) de développement du sport étudiant | https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-developpement-du-sport-etudiant-reference-2026-2496730/
+- 2026-12-04 | Stage | LFP - Ligue de Football Professionnel (LFP Media) | Stage - Business Developper Billetterie CSE et Groupes (H/F) | https://www.linkedin.com/jobs/view/4497569931
+- 2026-12-01 | Stage | Mouvens | Stage - Consultant(e) junior sport | https://www.cidj.com/travailler/offres-emploi/stage-consultante-junior-sport
+- 2026-11-25 | Stage | Groupe TF1 | Stage - Juriste Contenus et Direction des Sports - Janvier 2027 | https://www.lawprofiler.com/offres-emploi-juridique-tf1-groupe-stage-juriste-contenus-et-direction-des-sports-f-h-janv-27-16464.html
+- 2026-10-22 | Stage | Automobile Club de l'Ouest (24 Heures du Mans) | Stage assistant(e) pôle opérationnel contrôle et accueil (F/H) | https://recrutement.lemans.org/offer/11284-NDQ0NTMtUDVFWDA3
+
 ## Veille du 2026-12-14 (12 offres)
 
 - 2026-12-14 | Stage | Fédération Française de Rugby (FFR) | Stage 6 mois - Juriste droit du sport / Assistant juriste (Master 2 droit du sport / élève-avocat) - janvier 2027 | https://careers.flatchr.io/fr/company/ffr/vacancy/k5amxpq34ejngz2o-stage-6-mois-assistant-juriste-h-f/
