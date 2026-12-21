@@ -700,6 +700,21 @@
    "fichier": "mouvens.svg",
    "source": "site de l'employeur (cidj.com), 2026-12-17",
    "url": "https://www.cidj.com/themes/custom/cidj/logo.svg"
+  },
+  "strava": {
+   "fichier": "strava.svg",
+   "source": "Wikipédia en anglais, page Strava, File:Strava Logo.svg, 2026-12-21",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Strava_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "wme group img": {
+   "fichier": "wme-group-img.png",
+   "source": "Wikipédia en anglais, page WME Group, File:WME Group Logo 2026.png, 2026-12-21",
+   "url": "https://upload.wikimedia.org/wikipedia/en/5/59/WME_Group_Logo_2026.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "adobe": {
+   "fichier": "adobe.svg",
+   "source": "Wikimedia Commons, File:Adobe 1990 logo.svg, 2026-12-21",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Adobe_1990_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   }
  },
  "alias": {
@@ -828,13 +843,12 @@
   "teneo": "2026-12-17",
   "client audiovisuel via defi rh": "2026-12-17",
   "ville de bagnolet": "2026-11-19",
-  "kantar media fr": "2026-11-19",
+  "kantar media fr": "2026-12-21",
   "lagardere paris racing": "2026-11-19",
-  "federation francaise de basketball": "2026-11-19",
-  "lagardere paris racing racing club de france croix catelan": "2026-11-19",
-  "eventeam group keneo eventeam live hospitalites": "2026-11-19",
-  "adobe": "2026-11-19",
-  "volkswagen group france": "2026-11-19",
+  "federation francaise de basketball": "2026-12-21",
+  "lagardere paris racing racing club de france croix catelan": "2026-12-21",
+  "eventeam group keneo eventeam live hospitalites": "2026-12-21",
+  "volkswagen group france": "2026-12-21",
   "fanatics": "2026-11-23",
   "egym": "2026-11-23",
   "brooks running": "2026-11-23",
@@ -863,6 +877,9 @@
   "protection judiciaire de la jeunesse dt aquitaine nord": "2026-12-14",
   "l equipe amaury media": "2026-12-17",
   "nielsen sports france nielsen media": "2026-12-17",
-  "cabinet ask": "2026-12-17"
+  "cabinet ask": "2026-12-17",
+  "fuse france omnicom media": "2026-12-21",
+  "kco event pelham media": "2026-12-21",
+  "fairplay sports media": "2026-12-21"
  }
 }

@@ -484,3 +484,11 @@ Aucune source JSON ou RSS proposée ce jour : `sources.json` inchangé.
 - Stériles ou bloqués : LinkedIn sans connexion (429 après 1 à 3 requêtes, toutes familles), Sport Stratégies (WebFetch refusé), La Bonne Alternance (JS/404), Meent (pas de lien individuel), HelloWork par club (OM, OL, LOSC, Stade Toulousain, Racing 92, PSG : 0 ; AS Monaco : bruit), groupecreditagricole.jobs (aucune offre sponsoring), group.bnpparibas (403), Racine, Joffe, August Debouzy, LPA-CGR (404), SAJET (vide), Taleez OM (vide), intervieweb GL events (403), FDJ United, urbansoccer.softy.pro, GL events get_hr_data (aucun junior IDF), Liverpool FC, UK Sport, adidas Herzogenaurach, Club Brugge (403), Everton (vide), travaillerpourparis (403), emploi-territorial.
 - Slugs 404 (Lever, Greenhouse, Ashby, Recruitee, Personio, Teamtailor) : pandascore, freeletics, classpass, mindbody, overwolf, hevy, sportheroes, weezevent, ticketmaster, komoot, digitick, wyscout, sorare, onefootball, zwift, etc. Valides sans junior sport business : Ashby classpass/playlist/kalshi, Greenhouse gofundme, Workable (kitman-labs, hawk-eye-innovations, catapult, sportsdata : 0 offre), lagardere.teamtailor.com (hors sport).
 - Non testés faute de temps : Taleez FFBB, CROS et ligues régionales.
+
+## Ajouts du 2026-12-21
+
+- Nouveau : `atptourinc.careers.hibob.com` (HiBob, ATP Tour), lisible en HTML.
+- Nouveau : `fr.linkedin.com/jobs/<mot>-emplois` lisible en WebFetch (60 offres par page, dates relatives) ; `jobs-guest/.../seeMoreJobPostings` répond en curl avec un User-Agent navigateur. Le 429 arrive après 6 à 8 requêtes, prévoir 45 s de pause.
+- Stériles : Meent (pas de lien individuel), `groupecreditagricole.jobs` (fermé du 18/12/2026 au 04/01/2027), Village de la Justice (1 offre sport sur 98 pages), emploi-territorial, careers.flatchr.io worldathletics, urbansoccer.softy.pro, careers.fdjunited.com, recrutement.lemans.org (tout livré).
+- En 403 ou 404 : ffnatation, ffbb, ffbad, ffvolley, ffgolf, fftt, ffjudo, ffsa, ffessm, LPA-CGR, travaillerpourparis.rec.paris.fr.
+- ATS sans offre : Greenhouse (fanduel, betsson, underdog, seatgeek, monzo), Workable (blast, dice, esl, hawkeye, oneteam), Personio freeletics.

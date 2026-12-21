@@ -3,6 +3,36 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-12-21 (27 offres)
+
+- 2026-12-19 | Stage | A.S.O. - Amaury Sport Organisation | Stage - Assistant CRM et Marketing Digital H/F | https://fr.linkedin.com/jobs/view/stage-assistant-crm-et-marketing-digital-h-f-at-a-s-o-amaury-sport-organisation-4502989796
+- 2026-12-19 | Stage | Strava | Partnership Associate (Intern) | https://fr.linkedin.com/jobs/view/partnership-associate-intern-at-strava-4502564967
+- 2026-12-19 | Stage | SPORTFIVE (OL Lyon Promotion) | Stage - Chargé.e de mission Servicing Sponsoring H/F | https://fr.linkedin.com/jobs/view/4502951780
+- 2026-12-19 | Stage | Ligue de Football Professionnel (LFP Media) | Assistant Chef de Projet Football Data | https://www.hellowork.com/fr-fr/emplois/85664560.html
+- 2026-12-19 | Stage | SPORTFIVE | Sports Sales Support Internship (6-Month FTC) | https://jobs.sportfive.com/job/Altrincham-Sports-Sales-Support-Internship-%286-Month-FTC%29-WA14-1RN/1381544255/
+- 2026-12-19 | Stage | WME Group (IMG) | Intern, Tennis & Golf (IMG Tennis & WME Golf) | https://uk.linkedin.com/jobs/view/intern-tennis-golf-at-wme-group-4503397050
+- 2026-12-18 | Stage | Fuse France (Omnicom Media) | Stage Assistant chef de projet sport & gaming / e-sport H/F | https://fr.linkedin.com/jobs/view/4503452618
+- 2026-12-18 | Stage | KCO Event (Pelham Media) | [STAGE] Chargé(e) de projet événementiel | https://fr.linkedin.com/jobs/view/4502417950
+- 2026-12-18 | Stage | Salomon (Amer Sports) | Stage - Assistant(e) Brand Marketing Snowboard | https://fr.linkedin.com/jobs/view/4503460438
+- 2026-12-18 | Stage | Red Bull | Field Marketing Events Intern | https://jobs.smartrecruiters.com/RedBull/744000167903619
+- 2026-12-18 | Stage | A.S.O. (Amaury Sport Organisation) | STAGE - Assistant CRM et Marketing Digital H/F | https://carrieres.aso.fr/jobs/8912602-stage-assistant-crm-et-marketing-digital-h-f
+- 2026-12-18 | Stage | CIO (Comité international olympique) | IOC Sport Trainee (Lausanne, VD, CH) | https://ioc.jobs.hr.cloud.sap/job/Lausanne-IOC-Sport-Trainee-VD/1467832333/
+- 2026-12-18 | Stage | Decathlon | Rejoins-nous en stage pour l'organisation du Vitalsport ! 15/04 au 15/09 | https://joinus.decathlon.fr/fr/annonce/4743255-rejoins-nous-en-stage-pour-lorganisation-du-vitalsport-1504-au-1509-77410-claye-souilly
+- 2026-12-18 | Stage | Fédération Française de Rugby | Stage 6 mois - Assistant coordination évènementielle (H/F) | https://careers.flatchr.io/fr/company/ffr/vacancy/exy5jpxwmyq9z7lv-stage-6-mois-assistant-coordination-evenementielle-h-f/
+- 2026-12-18 | Stage | FairPlay Sports Media | Commercial Operations Intern – Iberia (Betting & Gaming) | https://es.linkedin.com/jobs/view/commercial-operations-intern-%E2%80%93-iberia-betting-gaming-at-fairplay-sports-media-4502516971
+- 2026-12-18 | Stage | Decathlon France | Assistant contrôleur de gestion (Stage 6 mois) | https://fr.linkedin.com/jobs/view/assistant-controleur-de-gestion-stage-6-mois-at-decathlon-france-4502458002
+- 2026-12-17 | Stage | Salomon (Groupe Amer Sports) | Stage - Assistant·e Brand Marketing Snowboard | https://www.hellowork.com/fr-fr/emplois/86596979.html
+- 2026-12-17 | Stage | ATP Tour | Intern, Athlete & Tournament Marketing | https://atptourinc.careers.hibob.com/jobs/2a2da1a2-dfcd-4d7e-8933-c9049e7e492e
+- 2026-12-17 | Stage | UEFA | National Associations Strategic Development Intern | https://emp.jobylon.com/jobs/404382-uefa-national-associations-strategic-development-intern/
+- 2026-12-14 | Stage | A.S.O. - Amaury Sport Organisation | Stage - Assistant Projet Marketing H/F | https://fr.linkedin.com/jobs/view/stage-assistant-projet-marketing-h-f-at-a-s-o-amaury-sport-organisation-4498651363
+- 2026-12-14 | Stage | JULBO | Stage - European Sports Events Coordinator | https://fr.linkedin.com/jobs/view/4501352183
+- 2026-12-08 | Stage | Paris Saint-Germain | Stagiaire Contrôleur de Gestion | https://www.hellowork.com/fr-fr/emplois/86297372.html
+- 2026-12-08 | Stage | Paris Saint-Germain | Assistant Webmarketing | https://www.hellowork.com/fr-fr/emplois/86269266.html
+- 2026-12-08 | Stage | Ligue de Football Professionnel (LFP Media) | Assistant Influence & Activations Digitales | https://www.hellowork.com/fr-fr/emplois/86269268.html
+- 2026-12-07 | Stage | Paris Saint-Germain | Stagiaire Administration des Ventes (hospitalités et billetterie) | https://www.hellowork.com/fr-fr/emplois/86251514.html
+- 2026-11-30 | Stage | Paris Saint-Germain | Stagiaire Business Intelligence & Développement Commercial | https://www.hellowork.com/fr-fr/emplois/85995876.html
+- 2026-11-30 | Stage | Paris Saint-Germain | Journaliste Reporter d'Images | https://www.hellowork.com/fr-fr/emplois/85995757.html
+
 ## Veille du 2026-12-17 (24 offres)
 
 - 2026-12-16 | Stage | L'Équipe (Amaury Media) | Stage - Chargé de Marketing Cross-Media (H/F) | https://fr.linkedin.com/jobs/view/4502630791
