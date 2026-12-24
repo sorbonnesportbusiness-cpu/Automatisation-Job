@@ -3,6 +3,92 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-12-24 (83 offres)
+
+- 2026-12-23 | Stage | In&motion | Stage - Assistant(e) Événementiel - 2027 | https://www.linkedin.com/jobs/view/4503803622
+- 2026-12-23 | Stage | Tikehau Capital | Internship – Communications, Foundation & Sponsorship (H/F) | https://www.linkedin.com/jobs/view/4505985796
+- 2026-12-23 | CDI | Brighton & Hove Albion FC | Ticketing Systems Coordinator | https://www.linkedin.com/jobs/view/4503581884
+- 2026-12-23 | Stage | Kings League | Internship – Global Social Media - Kings League Spain | https://www.linkedin.com/jobs/view/4503837985
+- 2026-12-23 | Stage | Kings League (Kosmos) | Internship – Business Intelligence, Sponsorship & Market Intelligence | https://www.linkedin.com/jobs/view/4504682718
+- 2026-12-23 | Stage | VF Corporation (The North Face, Vans, Timberland) | Marketing Intern - EMEA Internship Program | https://www.linkedin.com/jobs/view/4504694010
+- 2026-12-23 | Stage | Groupe TF1 (TF1 Pub) | Stage - Assistant.e commercial Francophonie & Sports | https://www.linkedin.com/jobs/view/4505929031
+- 2026-12-23 | CDD | CREPS Hauts-de-France | Chargé de développement économique et valorisation des ressources | https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-developpement-economique-et-valorisation-des-ressources-reference-2026-2510066/
+- 2026-12-23 | Stage | Kings League | Internship - Global Social Media | https://www.linkedin.com/jobs/view/4505958303
+- 2026-12-22 | Stage | FDJ UNITED | Assistant Community Manager Sport – Stage | https://www.linkedin.com/jobs/view/4505155821
+- 2026-12-22 | Stage | Feeling Sports | Chef de Projet (H/F) - Stage (6 mois) | https://www.linkedin.com/jobs/view/4505412578
+- 2026-12-22 | Stage | Tignes Développement | Stage - Assistant chef de projet événementiel (Tignes Open Lab Festival) | https://www.linkedin.com/jobs/view/4503533534
+- 2026-12-22 | Stage | Red Bull | Internship Global Partnerships | https://jobs.smartrecruiters.com/RedBull/744000168477269
+- 2026-12-22 | Stage | Paris Saint-Germain | Stagiaire Assistant(e) Brand Visibility - Avril 2027 | https://parissaintgermain.wd3.myworkdayjobs.com/rejoigneznous/job/BOULOGNE-BILLANCOURT/STAGIAIRE-ASSISTANT-E--BRAND-VISIBILITY--H-F----AVRIL-2027_015403
+- 2026-12-22 | Stage | Decathlon | Stage organisation du Vitalsport (partenariats et événementiel), 2 postes | https://joinus.decathlon.fr/fr/annonce/4748191-rejoins-nous-en-stage-pour-lorganisation-du-vitalsport-59650-villeneuve-dascq
+- 2026-12-22 | Stage | CNOSF | Stagiaire conciliation (droit du sport) | https://cnosf.taleez.com/jobs/stagiaire-conciliation-paris-comite-national-olympique-et-sportif-francais-cnosf
+- 2026-12-22 | CDI | Fédération Française de Rugby | Chef de projet « Axa Elite 1 » (H/F) | https://careers.flatchr.io/fr/company/ffr/vacancy/v41qg9ezbdkpk6xe-chef-de-projet-axa-elite-1-h-f/
+- 2026-12-22 | Stage | Fédération Française de Handball | Stagiaire graphiste (H/F) | https://www.ffhandball.fr/annonce-interne/graphiste-designer-junior-h-f_duplicated-2/
+- 2026-12-22 | Stage | Chambéry Savoie Mont Blanc Handball | Stage Assistant.e développement des revenus B2C & relation client | https://www.sportstrategies.com/offre-emploi/assistant-e-developpement-des-revenus-b2c-relation-client/
+- 2026-12-22 | CDI | DP World Tour | Broadcast Partnerships Executive | https://www.linkedin.com/jobs/view/4504481211
+- 2026-12-22 | CDI | The Great Run Company | Junior Partnerships Manager | https://www.linkedin.com/jobs/view/4505457108
+- 2026-12-22 | CDI | The Great Run Company | Event Coordinator | https://www.linkedin.com/jobs/view/4505454282
+- 2026-12-22 | CDI | Eversports Group (Matchpoint) | Sales Executive France (Ballsports) | https://www.eversportsmanager.com/career?gh_jid=5049474101
+- 2026-12-21 | CDD | Stade de Reims | Chargé(e) de Marketing & Activations | https://fr.linkedin.com/posts/stade-de-reims_cdd-charg%C3%A9-de-marketing-activations-activity-7540722586196828160-yLL7
+- 2026-12-21 | Stage | Salomon | INTERNSHIP - Paid Media Assistant M/F/X | https://jobs.smartrecruiters.com/Salomon/744000168213910
+- 2026-12-21 | Stage | Alpes 2030 (COJOP Jeux d'hiver) | Stage | Chargé(e) d'intégration commerciale (F/H) | https://carrieres.alpes2030.org/jobs/8925582-stage-charge-e-d-integration-commerciale-f-h
+- 2026-12-21 | Stage | Decathlon | Stagiaire pour l'organisation du Vitalsport à Besançon | https://joinus.decathlon.fr/fr/annonce/4746669-stagiaire-pour-lorganisation-du-vitalsport-a-besancon-25000-besancon
+- 2026-12-21 | CDI | Lawn Tennis Association (LTA) | Event Coordinator – Lexus Eastbourne Open | https://www.uksport.gov.uk/global/jobs/lawn-tennis-association/2027/01/03/event-coordinator--lexus-eastbourne-open
+- 2026-12-21 | CDI | Tottenham Hotspur Football Club | Digital Experience and Optimisation Executive | https://www.linkedin.com/jobs/view/4502862746
+- 2026-12-21 | CDI | HEAD | Junior Digital Marketing Manager - Paid Media | https://www.linkedin.com/jobs/view/4504819324
+- 2026-12-18 | CDI | Spartner Travel | Assistant·e Commercial·e F1 (H/F) | https://www.linkedin.com/jobs/view/4504153393
+- 2026-12-18 | CDI | Formula 1 | Accreditation Coordinator | https://uk.linkedin.com/jobs/view/accreditation-coordinator-at-formula-1-4504134690
+- 2026-12-18 | Alternance | i-Run | Chargé(e) de contenu international (H/F) - Alternance | https://www.linkedin.com/jobs/view/4502538487
+- 2026-12-18 | Stage | Red Bull | Internship International Revenue Management | https://jobs.redbull.com/int-en/internship-international-revenue-management--ref36168g
+- 2026-12-18 | CDI | HVM Racing | Chargé(e) de communication (H/F) | https://www.linkedin.com/jobs/view/4502439758
+- 2026-12-18 | CDI | THE·TEAM | Sales Executive, Premium Hospitality | https://www.linkedin.com/jobs/view/4504128708
+- 2026-12-18 | Stage | Specialized Bicycle Components | Internship Events & Marketing Switzerland | https://www.linkedin.com/jobs/view/4504144625
+- 2026-12-18 | CDI | Spartner Travel | F1 Business Developer (H/F) | https://www.linkedin.com/jobs/view/4503989595
+- 2026-12-18 | Stage | Patagonia | Community Marketing and Impact Intern (f/m/d) - 6 months | https://www.linkedin.com/jobs/view/4502922342
+- 2026-12-18 | Stage | Vice Golf | Intern / Working Student Content Creation | https://www.linkedin.com/jobs/view/4502527590
+- 2026-12-17 | Stage | Plenitude Arena (Paris La Défense Arena, Racing 92) | Stage - Assistant(e) Planning Stratégique & Brand Recommandation - Stratégie | https://join.com/companies/parisladefense-arena/17050224-stage-assistant-e-planning-strategique-et-brand-recommandation-strategie
+- 2026-12-17 | CDI | Everton Football Club | Partnerships Sales Executive | https://careers.evertonfc.com/job/1004985
+- 2026-12-17 | CDD | Commonwealth Games England | Marketing and Communications Coordinator | https://www.uksport.gov.uk/global/jobs/commonwealth-games-england/2027/01/06/marketing-and-communications-coordinator
+- 2026-12-17 | CDI | The Jockey Club (Newmarket Racecourses) | Marketing Executive | https://www.linkedin.com/jobs/view/4503490966
+- 2026-12-17 | CDI | Aston Martin Aramco F1 Team | Event Executive - HQ Guest Experience | https://www.linkedin.com/jobs/view/4501691463
+- 2026-12-16 | Stage | Ligue Nationale de Rugby | Stage - Assistant(e) Stades & Sécurité (janvier à juin 2027) | https://www.welcometothejungle.com/fr/companies/ligue-nationale-de-rugby/jobs/stage-assistant-e-stades-securite-janvier-a-juin-2027_paris
+- 2026-12-16 | CDI | England Rugby (RFU) | Rugby Events & Competitions Coordinator | https://www.linkedin.com/jobs/view/4501189433
+- 2026-12-16 | Stage | The HEINEKEN Company | Internship - Global Sponsorship | https://www.linkedin.com/jobs/view/4503203900
+- 2026-12-16 | CDI | Veo Technologies | FP&A Associate | https://jobs.lever.co/veo/82776db6-3681-4e4f-a7a1-fc2928c4f4fe
+- 2026-12-15 | Stage | Plenitude Arena (Paris La Défense Arena, Racing 92) | Stage - Stratégie Hospitalités (H/F) | https://join.com/companies/parisladefense-arena/17041664-stage-strategie-hospitalites-h-f
+- 2026-12-15 | Stage | Plenitude Arena (Paris La Défense Arena, Racing 92) | Stage - Assistant Servicing Hospitalités (H/F) | https://join.com/companies/parisladefense-arena/17041681-stage-assistant-servicing-hospitalites-h-f
+- 2026-12-15 | CDI | Formula E | Teams & Manufacturers Partnerships Coordinator | https://www.linkedin.com/jobs/view/4501833763
+- 2026-12-15 | CDI | Sunderland AFC | Product Marketing Executive | https://www.linkedin.com/jobs/view/4500798123
+- 2026-12-15 | CDI | AFC Bournemouth | Ticketing Services Representative | https://www.linkedin.com/jobs/view/4500736987
+- 2026-12-15 | CDI | Tipico | Junior Corporate Strategy Manager (m/f/x) | https://jobs.smartrecruiters.com/Tipico/744000167230014
+- 2026-12-14 | CDI | The Football Association | Partnerships Coordinator | https://www.linkedin.com/jobs/view/4501998812
+- 2026-12-14 | CDI | SPORTFIVE | Sales Executive - Betting & iGaming | https://www.linkedin.com/jobs/view/4501242722
+- 2026-12-12 | CDI | Glasgow Warriors (Scottish Rugby) | Customer Engagement Representative (Accessibility) | https://www.linkedin.com/jobs/view/4499515535
+- 2026-12-11 | Alternance | BR | Alternant·e Assistant·e Chef·fe de projets Look & Signalétique (H/F) | https://www.linkedin.com/jobs/view/4501350691
+- 2026-12-11 | Stage | Weezevent | Stage - Chargé de projet billetterie/cashless sport | https://www.linkedin.com/jobs/view/4500182331
+- 2026-12-11 | Stage | Groupe Rossignol | Stage Marketing - Softgoods (Assistant Chef de Produit Marketing) (H/F) | https://www.linkedin.com/jobs/view/4499167544
+- 2026-12-11 | Stage | Gang Surf | Stage Communication & Marketing (H/F) | https://www.linkedin.com/jobs/view/4501367493
+- 2026-12-10 | CDI | Southampton Football Club | Email Marketing Executive | https://www.linkedin.com/jobs/view/4498744788
+- 2026-12-09 | Stage | Rossignol Group | Stage Marketing - Softgoods (Assistant chef de produit) | https://www.linkedin.com/jobs/view/4499362018
+- 2026-12-09 | Stage | Rossignol Group | Stage - Créateur de contenu digital Photo Vidéo (On Piste / Station de Trail) | https://www.linkedin.com/jobs/view/4499349424
+- 2026-12-09 | CDD | beIN SPORTS France (beIN Régie) | Chef(fe) de Publicité (CDD) | https://fr.linkedin.com/jobs/view/chef-de-publicit%C3%A9-cheffe-de-publicit%C3%A9-cdd-at-bein-sports-france-4497949300
+- 2026-12-09 | CDI | AND THE NEW | Junior Social Media & Content Manager (Sport) | https://www.linkedin.com/jobs/view/4500419996
+- 2026-12-08 | CDI | FC Versailles | Responsable Club Entrepreneurs 1682 & Coordination des Relations Associés | https://www.hellowork.com/fr-fr/emplois/86297370.html
+- 2026-12-08 | CDD | Stade Rennais Football Club | Comptable | https://www.hellowork.com/fr-fr/emplois/86288737.html
+- 2026-12-07 | Stage | AS Monaco | Stagiaire graphiste (Brand Marketing) | https://mc.linkedin.com/jobs/view/stagiaire-graphiste-at-as-monaco-4498498007
+- 2026-12-07 | Stage | Montpellier Hérault Rugby (association) | Stagiaire Assistant Administratif et Comptable | https://www.hellowork.com/fr-fr/emplois/86256924.html
+- 2026-12-04 | Stage | Implus | Content Creation & Social Media Intern | https://www.linkedin.com/jobs/view/4495794312
+- 2026-12-04 | CDI | Chelsea FC Women | Social Media Executive | https://www.linkedin.com/jobs/view/4495799616
+- 2026-12-03 | CDD | INSEP | Chargé(e) de la boutique et des visites du site | https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-la-boutique-et-visites-du-site-reference-2026-2489927/
+- 2026-12-01 | Stage | The Faction Collective (Faction Skis) | Business Operations & Corporate Development Intern | https://www.linkedin.com/jobs/view/4496557126
+- 2026-11-30 | Alternance | La Nouvelle République du Centre-Ouest (Direction des Grands Événements) | Alternance - Assistant Communication et Relations Coureurs (F/H) | https://www.linkedin.com/jobs/view/4496328903
+- 2026-11-30 | Stage | North Actionsports Group | Marketing Intern | https://www.linkedin.com/jobs/view/4495681910
+- 2026-11-27 | Stage | Atomic (Amer Sports) | Intern International Marketing | https://www.linkedin.com/jobs/view/4493871848
+- 2026-11-27 | Stage | World Athletics | Stage 6 mois Assistant(e) en communication développement durable / Sustainability Communications Internship | https://careers.flatchr.io/fr/company/worldathletics/vacancy/wy3eop2emr291kmq-stage-6-mois-assistante-en-communication-developpement-durable-6-months-sustainability-communications-internship/
+- 2026-11-27 | CDI | Trackman | Graduateprogram: Associate, Strategic Finance | https://careers.trackman.com/o/graduateprogram-associate-strategic-finance
+- 2026-11-27 | CDD | École Nationale des Sports de Montagne (ENSM) | Chargé(e) de mission juridique | https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-juridique-reference-2026-2483324/
+- 2026-11-24 | Stage | OneTurn (Volcom, Spyder, Etnies) | Stage Projets Marketing & Événementiels (6 mois) | https://www.linkedin.com/jobs/view/4493018698
+- 2026-10-27 | Stage | Paris Basketball | Stage - Assistant(e) Commercial(e) Groupes (billetterie) | https://jobs.world.luccasoftware.com/rejoignez-le-paris-basketball-et-participez-a-son-developpement-ambitieux/assistante-commerciale-groupes-e73b908d-e9ec-46ef-865a-a104793a1d88
+
 ## Veille du 2026-12-21 (27 offres)
 
 - 2026-12-19 | Stage | A.S.O. - Amaury Sport Organisation | Stage - Assistant CRM et Marketing Digital H/F | https://fr.linkedin.com/jobs/view/stage-assistant-crm-et-marketing-digital-h-f-at-a-s-o-amaury-sport-organisation-4502989796

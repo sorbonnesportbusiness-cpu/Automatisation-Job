@@ -1085,6 +1085,56 @@
    "secteur": "Fitness",
    "filtre": "sport",
    "note": "Ajouté le 2026-11-23 (partenariats, marketing)."
+  },
+  {
+   "nom": "Trackman",
+   "ats": "recruitee",
+   "slug": "trackman",
+   "pays": "Monde",
+   "filtre": "tout",
+   "categorie": "Sportstech",
+   "secteur": "Sportstech",
+   "note": "trackman.recruitee.com/api/offers répond (mêmes offres que careers.trackman.com) ; graduate programme Strategic Finance à Hørsholm."
+  },
+  {
+   "nom": "Veo Technologies",
+   "ats": "lever",
+   "slug": "veo",
+   "pays": "Monde",
+   "filtre": "tout",
+   "categorie": "Sportstech",
+   "secteur": "Sportstech",
+   "note": "Caméras IA pour le sport, Copenhague ; offres finance et stages en anglais."
+  },
+  {
+   "nom": "VF Corporation (vfc_careers, programme stages EMEA)",
+   "ats": "workday",
+   "host": "vfc.wd5.myworkdayjobs.com",
+   "tenant": "vfc",
+   "site": "vfc_careers",
+   "pays": "Monde",
+   "filtre": "tout",
+   "categorie": "Marque / Sponsor",
+   "secteur": "Outdoor"
+  },
+  {
+   "nom": "Tipico",
+   "ats": "smartrecruiters",
+   "company": "Tipico",
+   "pays": "Monde",
+   "filtre": "tout",
+   "categorie": "Paris sportifs",
+   "secteur": "Paris sportifs",
+   "exclure": "aushilfe|retail|shop|werkstudent"
+  },
+  {
+   "nom": "Eversports",
+   "ats": "greenhouse",
+   "board": "eversports",
+   "pays": "Monde",
+   "filtre": "tout",
+   "categorie": "Sportstech",
+   "secteur": "Fitness / Padel"
   }
  ]
 }

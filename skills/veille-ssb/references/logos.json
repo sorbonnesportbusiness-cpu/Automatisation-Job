@@ -715,6 +715,41 @@
    "fichier": "adobe.svg",
    "source": "Wikimedia Commons, File:Adobe 1990 logo.svg, 2026-12-21",
    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Adobe_1990_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "brighton hove albion fc": {
+   "fichier": "brighton-hove-albion-fc.svg",
+   "source": "Wikipédia en français, page Brighton & Hove Albion Football Club, File:Logo_Brighton_&_Hove_Albion_2024.svg, 2026-12-24",
+   "url": "https://upload.wikimedia.org/wikipedia/fr/d/dd/Logo_Brighton_%26_Hove_Albion_2024.svg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "kings league": {
+   "fichier": "kings-league.png",
+   "source": "Wikipédia en anglais, page Kings League Mexico, File:Logo Americas Kings League.png, 2026-12-24",
+   "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Logo_Americas_Kings_League.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "federation francaise de handball": {
+   "fichier": "federation-francaise-de-handball.svg",
+   "source": "Wikipédia en français, page Fédération française de handball, File:Fédération_française_de_handball_Logo_2016.svg, 2026-12-24",
+   "url": "https://upload.wikimedia.org/wikipedia/fr/3/3e/F%C3%A9d%C3%A9ration_fran%C3%A7aise_de_handball_Logo_2016.svg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "chambery savoie mont blanc handball": {
+   "fichier": "chambery-savoie-mont-blanc-handball.svg",
+   "source": "Wikipédia en français, page Chambéry Savoie Mont Blanc Handball, File:Chambéry_Savoie_Mont-Blanc_handball_logo.svg, 2026-12-24",
+   "url": "https://upload.wikimedia.org/wikipedia/fr/e/e4/Chamb%C3%A9ry_Savoie_Mont-Blanc_handball_logo.svg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "eversports group matchpoint": {
+   "fichier": "eversports-group-matchpoint.svg",
+   "source": "site de l'employeur (eversportsmanager.com), 2026-12-24",
+   "url": "https://www.eversportsmanager.com/img/logo.svg"
+  },
+  "stade de reims": {
+   "fichier": "stade-de-reims.svg",
+   "source": "Wikipédia en anglais, page Stade de Reims, File:Stade_de_Reims_logo.svg, 2026-12-24",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Stade_de_Reims_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "lawn tennis association lta": {
+   "fichier": "lawn-tennis-association-lta.svg",
+   "source": "Wikipédia en anglais, page Lawn Tennis Association, File:LTA_colour_logo.svg, 2026-12-24",
+   "url": "https://upload.wikimedia.org/wikipedia/en/8/8f/LTA_colour_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
   }
  },
  "alias": {
@@ -751,7 +786,8 @@
   "lfp media ligue de football professionnel": "ligue de football professionnel lfp",
   "salomon": "salomon amer sports",
   "ligue de football professionnel": "ligue de football professionnel lfp",
-  "automobile club de l ouest circuit des 24 heures": "automobile club de l ouest aco"
+  "automobile club de l ouest circuit des 24 heures": "automobile club de l ouest aco",
+  "kings league kosmos": "kings league"
  },
  "introuvables": {
   "goxoa sports beer": "2026-11-10",
@@ -826,7 +862,7 @@
   "potel et chabot": "2026-11-10",
   "arenametrix": "2026-11-10",
   "paris la defense arena": "2026-11-10",
-  "cnosf": "2026-11-10",
+  "cnosf": "2026-12-24",
   "implus sklz triggerpoint rocktape": "2026-11-10",
   "havea impulse nutrition": "2026-11-10",
   "sport 2000 chambery groupe frasteya": "2026-11-10",
@@ -880,6 +916,12 @@
   "cabinet ask": "2026-12-17",
   "fuse france omnicom media": "2026-12-21",
   "kco event pelham media": "2026-12-21",
-  "fairplay sports media": "2026-12-21"
+  "fairplay sports media": "2026-12-21",
+  "in motion": "2026-12-24",
+  "tikehau capital": "2026-12-24",
+  "creps hauts de france": "2026-12-24",
+  "tignes developpement": "2026-12-24",
+  "dp world tour": "2026-12-24",
+  "the great run company": "2026-12-24"
  }
 }
