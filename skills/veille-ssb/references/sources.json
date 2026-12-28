@@ -1135,6 +1135,33 @@
    "filtre": "tout",
    "categorie": "Sportstech",
    "secteur": "Fitness / Padel"
+  },
+  {
+   "nom": "Crystal Palace FC",
+   "ats": "teamtailor",
+   "url": "https://careers.cpfc.co.uk",
+   "pays": "Royaume-Uni",
+   "categorie": "Club",
+   "secteur": "Football",
+   "filtre": "tout"
+  },
+  {
+   "nom": "Excel Sports Management",
+   "ats": "greenhouse",
+   "board": "excelsportsmanagement",
+   "pays": "Monde",
+   "categorie": "Agence",
+   "secteur": "Marketing sportif",
+   "filtre": "tout"
+  },
+  {
+   "nom": "Hudl",
+   "ats": "greenhouse",
+   "board": "hudl",
+   "pays": "Monde",
+   "categorie": "Sportstech",
+   "secteur": "Sportstech",
+   "filtre": "tout"
   }
  ]
 }

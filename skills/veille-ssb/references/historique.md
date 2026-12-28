@@ -3,6 +3,48 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-12-28 (39 offres)
+
+- 2026-12-28 | Alternance | Ligue Nationale de Basket (via MBA ESG) | Alternance - Assistant(e) web & Community Manager F/H (Ligue Nationale de Basket) | https://www.linkedin.com/jobs/view/4506666650
+- 2026-12-26 | Stage | OneTurn (Volcom, Spyder, Etnies) | Stage E-Merchandiser & Contenu (H/F/X) | https://www.linkedin.com/jobs/view/4504299834
+- 2026-12-24 | Stage | OC Sport Pen Duick | Stage - Assistant(e) Communication (Transat Paprec et La Solitaire du Figaro Paprec 2027) | https://www.hellowork.com/fr-fr/emplois/86784728.html
+- 2026-12-24 | CDI | FDJ United | CRM Executive - FI & EE | https://careers.fdjunited.com/en/job/london/crm-executive-fi-and-ee/3226/48045926400
+- 2026-12-24 | Stage | PMU | Stage - Contrôleur de Gestion H/F | https://www.linkedin.com/jobs/view/4506184753
+- 2026-12-24 | CDD | Département des Hauts-de-Seine | Chargé des dispositifs de soutien au sport de haut niveau (H/F) | https://choisirleservicepublic.gouv.fr/offre-emploi/charge-des-dispositifs-de-soutien-au-sport-de-haut-niveau-hf---departement-des-hauts-de-seine-reference-O092261224000506/
+- 2026-12-23 | CDI | evoke | Real Time CRM Executive (William Hill) | https://www.linkedin.com/jobs/view/4504678317
+- 2026-12-23 | CDI | The IRONMAN Group | Marketing Coordinator Trail EMEA | https://www.linkedin.com/jobs/view/4497097272
+- 2026-12-23 | Stage | Kings League (Kosmos) | Branded Content AI Agent Intern | https://www.linkedin.com/jobs/view/4504698011
+- 2026-12-23 | Stage | Diadora | Social Media / Digital Marketing Support Intern | https://www.linkedin.com/jobs/view/4505957364
+- 2026-12-23 | Stage | Salomon (Amer Sports) | Stage - Assistant(e) Marketing Snowboard (PLM) M/F/X | https://jobs.smartrecruiters.com/Salomon/744000168739154
+- 2026-12-23 | CDD | Ville de Beauvais (Plan d'eau du Canada) | Chargé de développement événementiel, commercialisation et labellisation (H/F) | https://www.emploi-territorial.fr/offre/o060261223000871-une-chargee-developpement-evenementiel-commercialisation-labellisation
+- 2026-12-22 | CDI | Gymshark | Brand Activations Executive | https://job-boards.eu.greenhouse.io/gymshark/jobs/4821828101
+- 2026-12-22 | Stage | Lacoste | Stage - Trésorerie Groupe / Gestion des Risques de Change et de Crédit (F/H) | https://www.linkedin.com/jobs/view/4489442232
+- 2026-12-21 | CDI | Allianz Ireland | Sponsorship Executive | https://www.linkedin.com/jobs/view/4504843016
+- 2026-12-21 | CDI | The Goodwood Group | Partnership Executive | https://www.linkedin.com/jobs/view/4501196438
+- 2026-12-21 | Stage | Alltricks | Coordinateur Retail & Trade Marketing (H/F) - Stage | https://alltricks.welcomekit.co/jobs/coordinateur-retail-trade-marketing-h-f-stage_bouc-bel-air
+- 2026-12-18 | CDI | Fox Racing (Revelyst) | Marketing Coordinator | https://www.linkedin.com/jobs/view/4502634639
+- 2026-12-17 | CDI | HOKA (Deckers Brands) | Associate Trade Marketing Manager Iberia | https://www.linkedin.com/jobs/view/4501671999
+- 2026-12-17 | CDI | UK Sport | Communications Officer | https://www.uksport.gov.uk/global/jobs/uk-sport/2027/01/04/communications-officer
+- 2026-12-17 | Stage | Patagonia | Impact Marketing and Engagement Intern | https://www.linkedin.com/jobs/view/4502358627
+- 2026-12-17 | CDD | JD Sports Fashion | Finance Graduate (JD Finance Graduate Rotation Scheme) | https://www.linkedin.com/jobs/view/4503741298
+- 2026-12-17 | Stage | EssilorLuxottica (Oakley, Bliz) | Stage - Assistant Brand Manager Oakley F/H | https://careers.essilorluxottica.com/job/Annecy-STAGE-Assistant-Brand-Manager-Oakley-FH/1467342833/
+- 2026-12-16 | CDI | Somerset County Cricket Club | Data Marketing & CRM Specialist | https://www.uksport.gov.uk/global/jobs/somerset-county-cricket-club/2027/01/03/data-marketing--crm-specialist
+- 2026-12-15 | Stage | Fusalp | Stagiaire Presse, Influence & Social Media | https://www.welcometothejungle.com/fr/companies/fusalp/jobs/stagiaire-presse-influence-social-media_paris
+- 2026-12-15 | CDI | Pure Padel | CRM & Performance Marketing Executive | https://www.linkedin.com/jobs/view/4501489825
+- 2026-12-14 | CDI | ATP Tour | Associate, Sporting Strategy & Corporate Development | https://www.linkedin.com/jobs/view/4502225156
+- 2026-12-11 | CDI | Nutripure | Chargé.e d'influence - Sport et Santé | https://nutripure.welcomekit.co/jobs/charge-e-d-influence-sport-et-sante_toulouse
+- 2026-12-11 | CDD | Communauté d'agglomération du Grand Saint-Dizier, Der et Vallées | Chargé de mission événementiel (F/H) - projets événementiels et sportifs | https://www.emploi-territorial.fr/offre/o052261211001263-charge-mission-evenementiel-h
+- 2026-12-10 | CDI | Groupe Rossignol | Coordinateur(trice) Trade Marketing France (H/F) | https://www.linkedin.com/jobs/view/4498391898
+- 2026-12-10 | CDI | Trackman | Junior B&P sales representative | https://careers.trackman.com/o/junior-bp-sales-representative
+- 2026-12-10 | Stage | Oberalp Group | Digital Marketing Internship Diadem | https://www.linkedin.com/jobs/view/4498721944
+- 2026-12-09 | Stage | Lacoste | Internship - Global Brand Collaborations Assistant | https://careers.lacoste.com/fr/annonce/4729473-intership-global-brand-collaborations-assistant-75016-paris
+- 2026-12-07 | Stage | Lacoste | Intern - Global Product Merchandising Men's Footwear | https://careers.lacoste.com/fr/annonce/4681457-intern-global-product-merch-mens-footwear-75016-paris
+- 2026-12-05 | Stage | Lacoste | Intern - Global Footwear Product Merchandiser Women & Kids | https://careers.lacoste.com/fr/annonce/4675899-intern-global-footwear-product-merchandiser-wmnkids-75016-paris
+- 2026-12-02 | CDD | Ville de Chevilly-Larue | Chargé de mission événementiel et vie sportive des associations (H/F) | https://www.emploi-territorial.fr/offre/o094261202000363-charge-mission-evenementielle
+- 2026-12-01 | Stage | Lacoste | Internship - EMEA Sales Assistant | https://careers.lacoste.com/fr/annonce/4716113-intership-emea-sales-assistant-75016-paris
+- 2026-11-19 | CDI | Wiremind (Eventori) | Account Executive (billetterie et revenue management pour clubs sportifs, offre Eventori) - CDI | https://wiremind-1714146283.teamtailor.com/jobs/8771000-account-executive-m-f-cdi-paris-fluent-english
+- 2026-11-02 | CDI | Creative Artists Agency (CAA Portas) | Business Analyst (CAA Portas, conseil en stratégie sport) | https://caa.wd1.myworkdayjobs.com/Careers/job/London-United-Kingdom/Business-Analyst_JR9426
+
 ## Veille du 2026-12-24 (83 offres)
 
 - 2026-12-23 | Stage | In&motion | Stage - Assistant(e) Événementiel - 2027 | https://www.linkedin.com/jobs/view/4503803622
