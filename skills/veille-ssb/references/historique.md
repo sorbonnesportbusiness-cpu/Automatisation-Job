@@ -3,6 +3,32 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-12-31 (23 offres)
+
+- 2026-12-30 | Stage | Oz'aléo | Stagiaire Coordinateur d'un festival d'escalade H/F | https://www.hellowork.com/fr-fr/emplois/86900531.html
+- 2026-12-30 | Stage | Decathlon | Rejoins-nous en stage pour l'organisation du Vitalsport ! | https://joinus.decathlon.fr/fr/annonce/4755061-rejoins-nous-en-stage-pour-lorganisation-du-vitalsport-69130-ecully
+- 2026-12-30 | CDI | Birmingham City FC | Ticketing Systems Coordinator | https://www.linkedin.com/jobs/view/4507349995
+- 2026-12-29 | Stage | Courir | Juriste Droit des Affaires Junior - Stage - F/H | https://jobs.smartrecruiters.com/Courir/744000169213270
+- 2026-12-29 | Stage | The IRONMAN Group | Volunteer Management Intern - Germany | https://secure7.saashr.com/ta/6216013.careers?CareersSearch=&career_portal_id=6216013&InFrameset=1&HostedBy=www.ironman.com&lang=en-US&ShowJob=654832064
+- 2026-12-29 | Stage | Virtuagym | Digital Marketing Intern Spain | https://jobs.virtuagym.com/jobs/8950845-digital-marketing-intern-spain
+- 2026-12-28 | Stage | Decathlon | STAGE Assistant(e) chef de produit plongée | https://joinus.decathlon.fr/fr/annonce/4751827-stage-assistante-chef-de-produit-plongee-64700-hendaye
+- 2026-12-28 | Stage | Olympique Lyonnais / Eagle Football Group (OL, OL Lyonnes) | Stage - Assistant Chef de Projet Marketing (H/F) | https://careers.ol.fr/job/DECINES-Stage-Assistant-Chef-de-Projet-Marketing-%28HF%29-69-69150/1381069257/
+- 2026-12-25 | CDD | Southampton FC | Accounts Payable Clerk | https://jobsinfootball.com/job/137316/accounts-payable-clerk/
+- 2026-12-24 | Stage | Racing Club de France Football | Stagiaire (ou alternant) Réseaux sociaux - deuxième partie de saison 2026/2027 | https://www.linkedin.com/posts/dans-le-cadre-du-d%C3%A9veloppement-de-ses-activit%C3%A9s-share-7541869177884573697-QFp-/
+- 2026-12-24 | Stage | Ville de Bourg-lès-Valence | Stage - Assistant événementiel sportif | https://www.emploi-territorial.fr/offre/o026261224000177-stage-assistant-evenementiel-sportif-h
+- 2026-12-22 | CDI | British Wheelchair Basketball | Communications Officer | https://britishwheelchairbasketball.co.uk/vacancy/communications-officer/
+- 2026-12-22 | CDI | Genius Sports | Junior Revenue Accountant | https://boards.greenhouse.io/geniussports/jobs/8241565003?gh_jid=8241565003
+- 2026-12-22 | Stage | bsport | Sales Operations AI & Automation Internship | https://careers.bsport.io/jobs/8937359-sales-operations-ai-automation-internship
+- 2026-12-21 | Stage | Fjällräven | Marketing Internships at Fjällräven | https://career.fjallraven.com/jobs/8924377-marketing-internships-at-fjallraven
+- 2026-12-18 | Stage | Decathlon | Rejoins-nous en stage pour l'organisation du Vitalsport ! 15/03 au 15/09 | https://joinus.decathlon.fr/fr/annonce/4743255-rejoins-nous-en-stage-pour-lorganisation-du-vitalsport-1503-au-1509-77410-claye-souilly
+- 2026-12-17 | CDD | LHH Recruitment Solutions (pour un grand groupe, partenaire cyclisme) | Assistant chef de projet sponsoring cyclisme (intérim) | https://www.hellowork.com/fr-fr/emplois/86586630.html
+- 2026-12-17 | CDI | EMD UK | Digital Marketing Executive | https://emduk.org/jobs/digital-marketing-executive/
+- 2026-12-17 | CDI | EMD UK | Content Marketing Executive | https://emduk.org/jobs/content-marketing-executive/
+- 2026-12-17 | CDI | Independent Football Regulator | Finance Associate | https://jobsinfootball.com/job/137014/finance-associate/
+- 2026-12-15 | Stage | IDEACTIF | STAGE - Assistant(e) Chef(fe) de Projet, pôle Sport | https://www.welcometothejungle.com/fr/companies/ideactif/jobs/stage-assistant-chef-fe-de-projets-ideactif-pole-sport_clichy
+- 2026-12-10 | CDI | Leicestershire County Cricket Club | Events and Venue Experience Executive | https://system.citrushr.com/Job?uid=mxdkmtaijjhfhrkkynsy
+- 2026-12-07 | Stage | FDJ United | Chargé de Mission Reporting Extra-Financiers ESG - F/H - Stage | https://careers.fdjunited.com/en/job/boulogne-billancourt/charge-de-mission-reporting-extra-financiers-esg-f-h-stage/3226/47563901376
+
 ## Veille du 2026-12-28 (39 offres)
 
 - 2026-12-28 | Alternance | Ligue Nationale de Basket (via MBA ESG) | Alternance - Assistant(e) web & Community Manager F/H (Ligue Nationale de Basket) | https://www.linkedin.com/jobs/view/4506666650

@@ -770,6 +770,36 @@
    "fichier": "formula-1.png",
    "source": "Wikipédia en français, page Cadillac Formula 1 Team, File:Cadillac_Formula_1_Team_logo.png, 2026-12-28",
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cadillac_Formula_1_Team_logo.png/960px-Cadillac_Formula_1_Team_logo.png?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  "birmingham city fc": {
+   "fichier": "birmingham-city-fc.svg",
+   "source": "Wikipédia en anglais, page Birmingham City F.C., File:Birmingham City FC logo.svg, 2026-12-31",
+   "url": "https://upload.wikimedia.org/wikipedia/en/6/68/Birmingham_City_FC_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "southampton fc": {
+   "fichier": "southampton-fc.png",
+   "source": "site de l'employeur (jobsinfootball.com), 2026-12-31",
+   "url": "https://jobsinfootball.com/templates/BootstrapDND/assets/images/JobsInFootball_Master_Logo_Dark_Blue.png"
+  },
+  "racing club de france football": {
+   "fichier": "racing-club-de-france-football.svg",
+   "source": "Wikipédia en anglais, page Racing Club de France Football, File:Racing_Club_de_France-logo.svg, 2026-12-31",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Racing_Club_de_France-logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "british wheelchair basketball": {
+   "fichier": "british-wheelchair-basketball.svg",
+   "source": "Wikipédia en anglais, page British Wheelchair Basketball, File:British Wheelchair Basketball logo.svg, 2026-12-31",
+   "url": "https://upload.wikimedia.org/wikipedia/en/d/d7/British_Wheelchair_Basketball_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "genius sports": {
+   "fichier": "genius-sports.png",
+   "source": "Wikipédia en anglais, page Genius Sports, File:Genius sports logo.png, 2026-12-31",
+   "url": "https://upload.wikimedia.org/wikipedia/en/a/af/Genius_sports_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "fjallraven": {
+   "fichier": "fjallraven.svg",
+   "source": "Wikipédia en anglais, page Fjällräven, File:Fjällräven logo.svg, 2026-12-31",
+   "url": "https://upload.wikimedia.org/wikipedia/en/5/58/Fj%C3%A4llr%C3%A4ven_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
   }
  },
  "alias": {
@@ -842,7 +872,7 @@
   "agence epic": "2026-11-10",
   "ouisportspirit oss barcelone": "2026-11-10",
   "publicis media publicis sport": "2026-11-10",
-  "theteam": "2026-11-10",
+  "theteam": "2026-12-31",
   "intersport group": "2026-11-10",
   "trainsweateat": "2026-11-10",
   "stellantis motorsport": "2026-11-10",
@@ -912,7 +942,7 @@
   "klox": "2026-11-26",
   "ville de lyon direction des sports": "2026-11-30",
   "utmb group": "2026-11-30",
-  "spartner travel": "2026-11-30",
+  "spartner travel": "2026-12-31",
   "outdoor consulting": "2026-12-04",
   "lcl": "2026-12-04",
   "paris entertainment company": "2026-12-04",
@@ -952,6 +982,13 @@
   "allianz ireland": "2026-12-28",
   "the goodwood group": "2026-12-28",
   "head": "2026-12-28",
-  "i run": "2026-12-28"
+  "i run": "2026-12-28",
+  "oz aleo": "2026-12-31",
+  "virtuagym": "2026-12-31",
+  "ville de bourg les valence": "2026-12-31",
+  "bsport": "2026-12-31",
+  "hvm racing": "2026-12-31",
+  "specialized bicycle components": "2026-12-31",
+  "patagonia": "2026-12-31"
  }
 }

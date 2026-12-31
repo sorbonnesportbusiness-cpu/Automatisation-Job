@@ -1162,6 +1162,42 @@
    "categorie": "Sportstech",
    "secteur": "Sportstech",
    "filtre": "tout"
+  },
+  {
+   "nom": "PMU",
+   "ats": "teamtailor",
+   "url": "https://pmu.teamtailor.com",
+   "pays": "France",
+   "categorie": "Paris sportifs",
+   "secteur": "Paris sportifs",
+   "filtre": "tout"
+  },
+  {
+   "nom": "Fjällräven",
+   "ats": "teamtailor",
+   "url": "https://career.fjallraven.com",
+   "pays": "Suède",
+   "categorie": "Marque / Sponsor",
+   "secteur": "Outdoor",
+   "filtre": "tout"
+  },
+  {
+   "nom": "Virtuagym",
+   "ats": "teamtailor",
+   "url": "https://jobs.virtuagym.com",
+   "pays": "Pays-Bas",
+   "categorie": "Sportstech",
+   "secteur": "Fitness",
+   "filtre": "tout"
+  },
+  {
+   "nom": "bsport",
+   "ats": "teamtailor",
+   "url": "https://careers.bsport.io",
+   "pays": "Monde",
+   "categorie": "Sportstech",
+   "secteur": "Fitness",
+   "filtre": "tout"
   }
  ]
 }
