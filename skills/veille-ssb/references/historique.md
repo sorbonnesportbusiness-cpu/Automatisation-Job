@@ -3,6 +3,13 @@
 Liste des liens déjà envoyés à l'association, la plus récente en premier. La veille
 suivante ne doit pas les reproposer. Ajouter un bloc par veille.
 
+## Veille du 2026-12-31 (4 offres)
+
+- 2026-12-29 | Stage | Compagnie des Alpes (domaines skiables, parcs de loisirs) | Stagiaire Auditeur-trice Interne - H/F | https://compagniedesalpes.softy.pro/offers/232915
+- 2026-12-28 | Stage | Kings League (Kosmos) | Internship - Partnership activation - Kings League Italy | https://kosmos.teamtailor.com/jobs/8948126-internship-partnership-activation-kings-league-italy
+- 2026-12-24 | CDI | Sportigo | SDR Italie & France - CDI - Paris 11e | https://www.linkedin.com/jobs/view/4504815044
+- 2026-12-24 | Stage | Björn Borg | Marketing Intern within product imagery production | https://www.linkedin.com/jobs/view/4502407685
+
 ## Veille du 2026-12-31 (23 offres)
 
 - 2026-12-30 | Stage | Oz'aléo | Stagiaire Coordinateur d'un festival d'escalade H/F | https://www.hellowork.com/fr-fr/emplois/86900531.html

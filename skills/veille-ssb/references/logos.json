@@ -800,6 +800,31 @@
    "fichier": "fjallraven.svg",
    "source": "Wikipédia en anglais, page Fjällräven, File:Fjällräven logo.svg, 2026-12-31",
    "url": "https://upload.wikimedia.org/wikipedia/en/5/58/Fj%C3%A4llr%C3%A4ven_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "bjorn borg": {
+   "fichier": "bjorn-borg.svg",
+   "source": "Wikipédia en anglais, page Björn Borg (brand), File:Logo of Björn Borg AB.svg, 2026-12-31",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Logo_of_Bj%C3%B6rn_Borg_AB.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  "emd uk": {
+   "fichier": "emd-uk.svg",
+   "source": "site de l'employeur (emduk.org), 2026-12-31",
+   "url": "https://emduk.org/wp-content/uploads/2026/03/PNG-Logo-Full.svg"
+  },
+  "hoka deckers brands": {
+   "fichier": "hoka-deckers-brands.png",
+   "source": "Wikipédia en anglais, page Deckers Brands, File:Deckers Brands logo.png, 2026-12-31",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Deckers_Brands_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "uk sport": {
+   "fichier": "uk-sport.png",
+   "source": "Wikipédia en anglais, page UK Sport, File:UK Sport logo.png, 2026-12-31",
+   "url": "https://upload.wikimedia.org/wikipedia/en/3/3e/UK_Sport_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  "everton football club": {
+   "fichier": "everton-football-club.svg",
+   "source": "Wikipédia en français, page Everton Football Club, File:Logo_Everton_FC_2023.svg, 2026-12-31",
+   "url": "https://upload.wikimedia.org/wikipedia/fr/8/87/Logo_Everton_FC_2023.svg?utm_source=fr.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
   }
  },
  "alias": {
@@ -838,7 +863,8 @@
   "ligue de football professionnel": "ligue de football professionnel lfp",
   "automobile club de l ouest circuit des 24 heures": "automobile club de l ouest aco",
   "kings league kosmos": "kings league",
-  "ligue nationale de basket via mba esg": "ligue nationale de basket via mba esg galileo"
+  "ligue nationale de basket via mba esg": "ligue nationale de basket via mba esg galileo",
+  "independent football regulator": "southampton fc"
  },
  "introuvables": {
   "goxoa sports beer": "2026-11-10",
@@ -989,6 +1015,15 @@
   "bsport": "2026-12-31",
   "hvm racing": "2026-12-31",
   "specialized bicycle components": "2026-12-31",
-  "patagonia": "2026-12-31"
+  "patagonia": "2026-12-31",
+  "sportigo": "2026-12-31",
+  "vice golf": "2026-12-31",
+  "lhh recruitment solutions pour un grand groupe partenaire cyclisme": "2026-12-31",
+  "jd sports fashion": "2026-12-31",
+  "commonwealth games england": "2026-12-31",
+  "the jockey club newmarket racecourses": "2026-12-31",
+  "aston martin aramco f1 team": "2026-12-31",
+  "somerset county cricket club": "2026-12-31",
+  "ligue nationale de rugby": "2026-12-31"
  }
 }
